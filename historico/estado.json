@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-09",
+  "atualizado_em": "2026-11-30",
   "conta": "1121095817536023",
   "campanha_id": "120247111995320449",
   "conjunto_id": "120247111995300449",
@@ -27,8 +27,8 @@
       "gancho": null,
       "estilo": null,
       "status": "PAUSED",
-      "gasto": 52.74,
-      "conversas": 1,
+      "gasto": 74.78,
+      "conversas": 2,
       "nota": "Movido para o conjunto Reels (limitado) em 27/10/2026"
     },
     {
@@ -39,8 +39,8 @@
       "gancho": "pergunta",
       "estilo": null,
       "status": "PAUSED",
-      "gasto": 10.74,
-      "conversas": 2,
+      "gasto": 53.0,
+      "conversas": 10,
       "nota": "Pausado em 09/11/2026 a pedido do Mateus (carrossel; limite de 6 ativos)"
     },
     {
@@ -51,8 +51,8 @@
       "gancho": null,
       "estilo": null,
       "status": "PAUSED",
-      "gasto": 10.84,
-      "conversas": 0,
+      "gasto": 60.92,
+      "conversas": 7,
       "nota": "Pausado em 09/11/2026 a pedido do Mateus (carrossel; limite de 6 ativos)"
     },
     {
@@ -63,8 +63,8 @@
       "gancho": null,
       "estilo": null,
       "status": "PAUSED",
-      "gasto": 10.89,
-      "conversas": 0,
+      "gasto": 24.86,
+      "conversas": 4,
       "nota": "Pausado em 09/11/2026 a pedido do Mateus (carrossel; limite de 6 ativos)"
     },
     {
@@ -75,8 +75,8 @@
       "gancho": null,
       "estilo": null,
       "status": "PAUSED",
-      "gasto": 14.79,
-      "conversas": 1,
+      "gasto": 47.73,
+      "conversas": 5,
       "nota": "Pausado em 09/11/2026 a pedido do Mateus (carrossel; limite de 6 ativos)"
     },
     {
@@ -100,10 +100,21 @@
       "gancho": "pergunta",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "gasto": 232.79,
+      "conversas": 35,
       "criado_em": "2026-10-27",
-      "stories": "so_feed"
+      "stories": "so_feed",
+      "qualidade": {
+        "veredito": "cedo",
+        "leads": 16,
+        "maduras": 5,
+        "qualificadas": 1,
+        "clientes": 0,
+        "parceiro": 3,
+        "nada": 1,
+        "custo_por_qualificada": 223.01,
+        "lido_em": "2026-11-30"
+      }
     },
     {
       "ad_id": "120247219202920449",
@@ -115,10 +126,21 @@
       "gancho": "caro-demais",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "gasto": 495.47,
+      "conversas": 82,
       "criado_em": "2026-10-27",
-      "stories": "so_feed"
+      "stories": "so_feed",
+      "qualidade": {
+        "veredito": "cedo",
+        "leads": 52,
+        "maduras": 6,
+        "qualificadas": 0,
+        "clientes": 0,
+        "parceiro": 2,
+        "nada": 4,
+        "custo_por_qualificada": null,
+        "lido_em": "2026-11-30"
+      }
     },
     {
       "ad_id": "120247219203390449",
@@ -130,10 +152,21 @@
       "gancho": "boleto",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "gasto": 269.03,
+      "conversas": 44,
       "criado_em": "2026-10-27",
-      "stories": "so_feed"
+      "stories": "so_feed",
+      "qualidade": {
+        "veredito": "cedo",
+        "leads": 24,
+        "maduras": 4,
+        "qualificadas": 0,
+        "clientes": 0,
+        "parceiro": 0,
+        "nada": 3,
+        "custo_por_qualificada": null,
+        "lido_em": "2026-11-30"
+      }
     },
     {
       "ad_id": "120247219213320449",
@@ -144,7 +177,7 @@
       "estilo": null,
       "conjunto_id": "120247219210340449",
       "status": "ACTIVE",
-      "gasto": 0,
+      "gasto": 8.45,
       "conversas": 0,
       "criado_em": "2026-10-27",
       "copia_de": "120247127241200449"
@@ -157,11 +190,12 @@
       "gancho": null,
       "estilo": null,
       "conjunto_id": "120247219210340449",
-      "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "status": "PAUSED",
+      "gasto": 138.46,
+      "conversas": 3,
       "criado_em": "2026-10-27",
-      "copia_de": "120247111995310449"
+      "copia_de": "120247111995310449",
+      "nota": "Pausado pelo Mateus em 24/11/2026; não reativar"
     },
     {
       "ad_id": "120247457968890449",
@@ -173,7 +207,7 @@
       "gancho": "pergunta",
       "conjunto_id": "120247111995300449",
       "status": "PAUSED",
-      "gasto": 0,
+      "gasto": 0.03,
       "conversas": 0,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
@@ -223,12 +257,14 @@
       "estilo": "autoridade",
       "gancho": "pergunta",
       "conjunto_id": "120247111995300449",
-      "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "status": "PAUSED",
+      "gasto": 49.83,
+      "conversas": 2,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
-      "saudacao_whatsapp": true
+      "saudacao_whatsapp": true,
+      "pausado_em": "2026-11-30",
+      "pausa_motivo": "Corte B: R$ 49,83 e 2 conversas (R$ 24,92 cada), mais que o dobro do melhor (R$ 5,30)"
     },
     {
       "ad_id": "120247458343840449",
@@ -239,12 +275,25 @@
       "estilo": "selos",
       "gancho": "pagando-mais",
       "conjunto_id": "120247111995300449",
-      "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "status": "PAUSED",
+      "gasto": 64.78,
+      "conversas": 6,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
-      "saudacao_whatsapp": true
+      "saudacao_whatsapp": true,
+      "qualidade": {
+        "veredito": "cedo",
+        "leads": 2,
+        "maduras": 0,
+        "qualificadas": 1,
+        "clientes": 0,
+        "parceiro": 0,
+        "nada": 0,
+        "custo_por_qualificada": 51.84,
+        "lido_em": "2026-11-30"
+      },
+      "pausado_em": "2026-11-30",
+      "pausa_motivo": "Corte B: R$ 64,78 e 6 conversas (R$ 10,80 cada), acima de 2 × R$ 5,30 = R$ 10,60; veredito do Mirante 'cedo' (2 leads, 1 em negociação), sem proteção"
     },
     {
       "ad_id": "120247458344780449",
@@ -256,11 +305,29 @@
       "gancho": "boleto",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 0,
-      "conversas": 0,
+      "gasto": 27.31,
+      "conversas": 3,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
       "saudacao_whatsapp": true
+    },
+    {
+      "ad_id": "120247792709940449",
+      "nome": "SM · 2026-11-30-E2 · selos · pagando-mais",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-11-30",
+      "estilo": "selos",
+      "gancho": "pagando-mais",
+      "conjunto_id": "120247111995300449",
+      "status": "DRAFT",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-11-30",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "a97b88eb5c6b0638a9164187152b93f7",
+      "nota": "Ficou só no rascunho: a Meta recusou publicar (erro 3858634, 'Advertiser is missing': a conta não tem anunciante verificado). Publicar quando o bloqueio for resolvido."
     }
   ],
   "frases_usadas": [
@@ -287,13 +354,13 @@
     "Você paga a mais no plano de saúde?",
     "O plano de saúde já não cabe no bolso?"
   ],
-  "semanas_dentro_da_meta": 0,
+  "semanas_dentro_da_meta": 1,
   "primeira_execucao_feita": true,
-  "orcamento_diario": 35.0,
+  "orcamento_diario": 50.0,
   "teto_mensal": 1500.0,
   "conjunto_reels_id": "120247219210340449",
   "conjunto_reels_teto_diario": 6.0,
-  "stories_suportado": null,
+  "stories_suportado": false,
   "publico": {
     "idade": "30-64",
     "publico_automatico_meta": false,
@@ -312,5 +379,70 @@
   },
   "regras_texto": [
     "A manchete sempre diz 'plano de saúde' por extenso (nunca só 'plano'), para ficar claro do que se trata (Mateus, 09/11/2026)."
-  ]
+  ],
+  "historico_semanas": [
+    {
+      "semana": "2026-11-16",
+      "gasto": 296.79,
+      "conversas": 42,
+      "custo": 7.07,
+      "dentro": true
+    },
+    {
+      "semana": "2026-11-23",
+      "gasto": 301.85,
+      "conversas": 45,
+      "custo": 6.71,
+      "dentro": true,
+      "escala": "R$ 42 → R$ 50/dia"
+    },
+    {
+      "semana": "2026-11-30",
+      "gasto": 360.1,
+      "conversas": 49,
+      "custo": 7.35,
+      "dentro": true
+    }
+  ],
+  "stories_motivo": "Decidido em 30/11/2026 sem tentativa: a arte de stories por posicionamento só sai pelo ads_create_creative, que não leva a saudação do WhatsApp (obrigatória desde 09/11) e recusa clique-para-WhatsApp nesta conta (26/10). Seguir só com o feed.",
+  "reserva": [
+    {
+      "lote": "2026-11-30",
+      "id": "2026-11-30-E2",
+      "situacao": "rascunho na Meta (ad 120247792709940449), bloqueado"
+    },
+    {
+      "lote": "2026-11-30",
+      "id": "2026-11-30-E1",
+      "image_hash": "da74b76a15b6153d0ce53e4a500f410c",
+      "situacao": "imagem já enviada à Meta, anúncio não criado"
+    },
+    {
+      "lote": "2026-11-30",
+      "id": "2026-11-30-E3",
+      "situacao": "no repositório, não enviado"
+    },
+    {
+      "lote": "2026-11-16 e 2026-11-23",
+      "situacao": "só texto (AVISO.txt no Drive); sem imagens no repositório"
+    }
+  ],
+  "bloqueios": [
+    {
+      "desde": "2026-11-30",
+      "tipo": "anunciante_nao_verificado",
+      "detalhe": "Anúncio novo no conjunto principal não publica: erro 3858634 'Advertiser is missing' (conta sem anunciante verificado ou pendente). Provável ligação com a alteração pendente no conjunto (regional_regulated_categories = VOLUNTARY_VERIFICATION, GLOBAL_FINSERV), feita fora da rotina em 11/11/2026 11:04 e nunca publicada. Os anúncios que já estavam no ar seguem rodando."
+    }
+  ],
+  "rascunho_alheio": {
+    "objeto": "120247111995300449",
+    "valores": {
+      "regional_regulated_categories": [
+        "VOLUNTARY_VERIFICATION",
+        "GLOBAL_FINSERV"
+      ]
+    },
+    "desde": "2026-11-11T11:04-03:00",
+    "publicado": false
+  }
 }
