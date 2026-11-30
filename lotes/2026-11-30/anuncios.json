@@ -1,0 +1,44 @@
+{
+  "versao": 2,
+  "data": "2026-11-30",
+  "commit_imagens": "ee52fed14d415646e1fe5e7f2198674855d87eb9",
+  "nota": "Ganchos escolhidos pela qualidade do Mirante (pergunta e pagando-mais trouxeram as únicas leads qualificadas) + o gancho de menor custo por conversa (caro-demais) no estilo boleto.",
+  "anuncios": [
+    {
+      "id": "2026-11-30-E1",
+      "estilo": "autoridade",
+      "gancho": "pergunta",
+      "titulo": "Seu plano de saúde subiu sem explicação?",
+      "texto_principal": "Paga o plano de saúde, seu ou dos seus pais, e ele subiu sem explicação? Separe o boleto e fale com a gente no WhatsApp.",
+      "titulo_link": "Fale com a gente no WhatsApp",
+      "arquivo_feed": "E1-autoridade-feed.jpg",
+      "arquivo_stories": "E1-autoridade-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ee52fed14d415646e1fe5e7f2198674855d87eb9/lotes/2026-11-30/E1-autoridade-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ee52fed14d415646e1fe5e7f2198674855d87eb9/lotes/2026-11-30/E1-autoridade-stories.jpg"
+    },
+    {
+      "id": "2026-11-30-E2",
+      "estilo": "selos",
+      "gancho": "pagando-mais",
+      "titulo": "Você paga a mais no plano de saúde?",
+      "texto_principal": "Você ou seus pais podem estar pagando a mais no plano de saúde. Tenha a carta de reajuste em mãos e fale no WhatsApp.",
+      "titulo_link": "Fale com a gente no WhatsApp",
+      "arquivo_feed": "E2-selos-feed.jpg",
+      "arquivo_stories": "E2-selos-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ee52fed14d415646e1fe5e7f2198674855d87eb9/lotes/2026-11-30/E2-selos-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ee52fed14d415646e1fe5e7f2198674855d87eb9/lotes/2026-11-30/E2-selos-stories.jpg"
+    },
+    {
+      "id": "2026-11-30-E3",
+      "estilo": "boleto",
+      "gancho": "caro-demais",
+      "titulo": "O plano de saúde já não cabe no bolso?",
+      "texto_principal": "O plano de saúde ficou pesado no orçamento? Separe o boleto antigo e o atual e converse com a gente pelo WhatsApp.",
+      "titulo_link": "Fale com a gente no WhatsApp",
+      "arquivo_feed": "E3-boleto-feed.jpg",
+      "arquivo_stories": "E3-boleto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ee52fed14d415646e1fe5e7f2198674855d87eb9/lotes/2026-11-30/E3-boleto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ee52fed14d415646e1fe5e7f2198674855d87eb9/lotes/2026-11-30/E3-boleto-stories.jpg"
+    }
+  ]
+}
