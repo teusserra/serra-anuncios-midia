@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-07",
   "conta": "1121095817536023",
   "campanha_id": "120247111995320449",
   "conjunto_id": "120247111995300449",
@@ -100,20 +100,20 @@
       "gancho": "pergunta",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 232.79,
-      "conversas": 35,
+      "gasto": 314.87,
+      "conversas": 47,
       "criado_em": "2026-10-27",
       "stories": "so_feed",
       "qualidade": {
-        "veredito": "cedo",
-        "leads": 16,
-        "maduras": 5,
+        "veredito": "traz_parceiro",
+        "leads": 23,
+        "maduras": 8,
         "qualificadas": 1,
         "clientes": 0,
         "parceiro": 3,
-        "nada": 1,
-        "custo_por_qualificada": 223.01,
-        "lido_em": "2026-11-30"
+        "nada": 2,
+        "custo_por_qualificada": 302.92,
+        "lido_em": "2026-12-07"
       }
     },
     {
@@ -126,20 +126,20 @@
       "gancho": "caro-demais",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 495.47,
-      "conversas": 82,
+      "gasto": 689.33,
+      "conversas": 109,
       "criado_em": "2026-10-27",
       "stories": "so_feed",
       "qualidade": {
-        "veredito": "cedo",
-        "leads": 52,
-        "maduras": 6,
+        "veredito": "fraco",
+        "leads": 70,
+        "maduras": 30,
         "qualificadas": 0,
         "clientes": 0,
         "parceiro": 2,
-        "nada": 4,
+        "nada": 15,
         "custo_por_qualificada": null,
-        "lido_em": "2026-11-30"
+        "lido_em": "2026-12-07"
       }
     },
     {
@@ -152,20 +152,20 @@
       "gancho": "boleto",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 269.03,
-      "conversas": 44,
+      "gasto": 306.27,
+      "conversas": 50,
       "criado_em": "2026-10-27",
       "stories": "so_feed",
       "qualidade": {
-        "veredito": "cedo",
+        "veredito": "fraco",
         "leads": 24,
-        "maduras": 4,
+        "maduras": 16,
         "qualificadas": 0,
         "clientes": 0,
         "parceiro": 0,
-        "nada": 3,
+        "nada": 2,
         "custo_por_qualificada": null,
-        "lido_em": "2026-11-30"
+        "lido_em": "2026-12-07"
       }
     },
     {
@@ -177,7 +177,7 @@
       "estilo": null,
       "conjunto_id": "120247219210340449",
       "status": "ACTIVE",
-      "gasto": 8.45,
+      "gasto": 15.3,
       "conversas": 0,
       "criado_em": "2026-10-27",
       "copia_de": "120247127241200449"
@@ -276,7 +276,7 @@
       "gancho": "pagando-mais",
       "conjunto_id": "120247111995300449",
       "status": "PAUSED",
-      "gasto": 64.78,
+      "gasto": 64.92,
       "conversas": 6,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
@@ -284,13 +284,14 @@
       "qualidade": {
         "veredito": "cedo",
         "leads": 2,
-        "maduras": 0,
+        "maduras": 2,
         "qualificadas": 1,
-        "clientes": 0,
+        "clientes": 1,
         "parceiro": 0,
         "nada": 0,
-        "custo_por_qualificada": 51.84,
-        "lido_em": "2026-11-30"
+        "custo_por_qualificada": 64.92,
+        "honorarios_contratados": 1290,
+        "lido_em": "2026-12-07"
       },
       "pausado_em": "2026-11-30",
       "pausa_motivo": "Corte B: R$ 64,78 e 6 conversas (R$ 10,80 cada), acima de 2 × R$ 5,30 = R$ 10,60; veredito do Mirante 'cedo' (2 leads, 1 em negociação), sem proteção"
@@ -305,7 +306,7 @@
       "gancho": "boleto",
       "conjunto_id": "120247111995300449",
       "status": "ACTIVE",
-      "gasto": 27.31,
+      "gasto": 38.29,
       "conversas": 3,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
@@ -357,9 +358,9 @@
     "Seu plano de saúde subiu dentro da lei?",
     "Boleto do plano de saúde subiu de novo?"
   ],
-  "semanas_dentro_da_meta": 1,
+  "semanas_dentro_da_meta": 2,
   "primeira_execucao_feita": true,
-  "orcamento_diario": 50.0,
+  "orcamento_diario": 49.0,
   "teto_mensal": 1500.0,
   "conjunto_reels_id": "120247219210340449",
   "conjunto_reels_teto_diario": 6.0,
@@ -405,10 +406,33 @@
       "conversas": 49,
       "custo": 7.35,
       "dentro": true
+    },
+    {
+      "semana": "2026-12-07",
+      "gasto": 331.27,
+      "conversas": 46,
+      "custo": 7.2,
+      "dentro": true,
+      "escala": "não (teto de dezembro não comporta; orçamento reduzido de R$ 50 para R$ 49/dia)"
     }
   ],
   "stories_motivo": "Decidido em 30/11/2026 sem tentativa: a arte de stories por posicionamento só sai pelo ads_create_creative, que não leva a saudação do WhatsApp (obrigatória desde 09/11) e recusa clique-para-WhatsApp nesta conta (26/10). Seguir só com o feed.",
   "reserva": [
+    {
+      "lote": "2026-12-07",
+      "id": "2026-12-07-E1",
+      "situacao": "no repositório, não enviado (bloqueio da Meta)"
+    },
+    {
+      "lote": "2026-12-07",
+      "id": "2026-12-07-E2",
+      "situacao": "no repositório, não enviado (bloqueio da Meta)"
+    },
+    {
+      "lote": "2026-12-07",
+      "id": "2026-12-07-E3",
+      "situacao": "no repositório, não enviado (bloqueio da Meta)"
+    },
     {
       "lote": "2026-11-30",
       "id": "2026-11-30-E2",
@@ -434,7 +458,16 @@
     {
       "desde": "2026-11-30",
       "tipo": "anunciante_nao_verificado",
-      "detalhe": "Anúncio novo no conjunto principal não publica: erro 3858634 'Advertiser is missing' (conta sem anunciante verificado ou pendente). Provável ligação com a alteração pendente no conjunto (regional_regulated_categories = VOLUNTARY_VERIFICATION, GLOBAL_FINSERV), feita fora da rotina em 11/11/2026 11:04 e nunca publicada. Os anúncios que já estavam no ar seguem rodando."
+      "detalhe": "Anúncio novo no conjunto principal não publica: erro 3858634 'Advertiser is missing' (conta sem anunciante verificado ou pendente). Provável ligação com a alteração pendente no conjunto (regional_regulated_categories = VOLUNTARY_VERIFICATION, GLOBAL_FINSERV), feita fora da rotina em 11/11/2026 11:04 e nunca publicada. Os anúncios que já estavam no ar seguem rodando.",
+      "conferido_em": [
+        "2026-12-07"
+      ],
+      "situacao_07_12": "Sem mudança: a alteração pendente no conjunto continua lá (ninguém mexeu na conta desde 30/11, só cobranças) e o rascunho E2 de 30/11 segue com o erro 3858634."
+    },
+    {
+      "desde": "2026-12-07",
+      "tipo": "permissao_da_tarefa",
+      "detalhe": "Na rodada de 07/12 a verificação de permissão da própria tarefa agendada recusou publicar o rascunho do anúncio (ads_activate_entity no anúncio). A publicação do orçamento da campanha foi aceita. Mesmo sem esse bloqueio, a Meta recusaria pelo anunciante não verificado."
     }
   ],
   "rascunho_alheio": {
@@ -447,5 +480,12 @@
     },
     "desde": "2026-11-11T11:04-03:00",
     "publicado": false
+  },
+  "meses": {
+    "2026-11": {
+      "gasto": 1312.38,
+      "conversas": 193,
+      "custo": 6.8
+    }
   }
 }
