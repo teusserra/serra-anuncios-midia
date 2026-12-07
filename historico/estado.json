@@ -99,7 +99,7 @@
       "estilo": "autoridade",
       "gancho": "pergunta",
       "conjunto_id": "120247111995300449",
-      "status": "ACTIVE",
+      "status": "PAUSED",
       "gasto": 314.87,
       "conversas": 47,
       "criado_em": "2026-10-27",
@@ -114,7 +114,8 @@
         "nada": 2,
         "custo_por_qualificada": 302.92,
         "lido_em": "2026-12-07"
-      }
+      },
+      "nota": "pausado 07/12: substituído pelo lote v5 (teste A/B com e sem rosto)"
     },
     {
       "ad_id": "120247219202920449",
@@ -125,7 +126,7 @@
       "estilo": "selos",
       "gancho": "caro-demais",
       "conjunto_id": "120247111995300449",
-      "status": "ACTIVE",
+      "status": "PAUSED",
       "gasto": 689.33,
       "conversas": 109,
       "criado_em": "2026-10-27",
@@ -140,7 +141,8 @@
         "nada": 15,
         "custo_por_qualificada": null,
         "lido_em": "2026-12-07"
-      }
+      },
+      "nota": "pausado 07/12 pelo Mateus no chat (foto da Rita atraía público errado; nunca mais usar o rosto da Rita)"
     },
     {
       "ad_id": "120247219203390449",
@@ -151,7 +153,7 @@
       "estilo": "boleto",
       "gancho": "boleto",
       "conjunto_id": "120247111995300449",
-      "status": "ACTIVE",
+      "status": "PAUSED",
       "gasto": 306.27,
       "conversas": 50,
       "criado_em": "2026-10-27",
@@ -166,7 +168,8 @@
         "nada": 2,
         "custo_por_qualificada": null,
         "lido_em": "2026-12-07"
-      }
+      },
+      "nota": "pausado 07/12: substituído pelo lote v5"
     },
     {
       "ad_id": "120247219213320449",
@@ -305,12 +308,13 @@
       "estilo": "boleto",
       "gancho": "boleto",
       "conjunto_id": "120247111995300449",
-      "status": "ACTIVE",
+      "status": "PAUSED",
       "gasto": 38.29,
       "conversas": 3,
       "criado_em": "2026-11-09",
       "stories": "so_feed",
-      "saudacao_whatsapp": true
+      "saudacao_whatsapp": true,
+      "nota": "pausado 07/12: substituído pelo lote v5 (já estava no corte B)"
     },
     {
       "ad_id": "120247792709940449",
@@ -328,7 +332,121 @@
       "stories": "so_feed",
       "saudacao_whatsapp": true,
       "image_hash": "a97b88eb5c6b0638a9164187152b93f7",
-      "nota": "Ficou só no rascunho: a Meta recusou publicar (erro 3858634, 'Advertiser is missing': a conta não tem anunciante verificado). Publicar quando o bloqueio for resolvido."
+      "nota": "Ficou só no rascunho: a Meta recusou publicar (erro 3858634, 'Advertiser is missing': a conta não tem anunciante verificado). Publicar quando o bloqueio for resolvido. | 07/12: NÃO publicar (estilo selos com a Rita, vetado pelo Mateus). Descartar o rascunho com confirmação dele."
+    },
+    {
+      "ad_id": "120247921499240449",
+      "nome": "SM · 2026-12-07-v5 · Q1-rosto",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-12-07-v5",
+      "estilo": "retrato",
+      "gancho": "legalidade",
+      "rosto": true,
+      "par_ab": "Q1",
+      "conjunto_id": "120247111995300449",
+      "status": "ACTIVE",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-12-07",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "0db26f383dbbc8223694e03a5884246c"
+    },
+    {
+      "ad_id": "120247921506820449",
+      "nome": "SM · 2026-12-07-v5 · Q1-sem",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-12-07-v5",
+      "estilo": "clausula",
+      "gancho": "legalidade",
+      "rosto": false,
+      "par_ab": "Q1",
+      "conjunto_id": "120247111995300449",
+      "status": "ACTIVE",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-12-07",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "3a8db40a64278c52c1e1a57c1b1261ae"
+    },
+    {
+      "ad_id": "120247921507410449",
+      "nome": "SM · 2026-12-07-v5 · Q2-rosto",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-12-07-v5",
+      "estilo": "editorial",
+      "gancho": "59-anos",
+      "rosto": true,
+      "par_ab": "Q2",
+      "conjunto_id": "120247111995300449",
+      "status": "ACTIVE",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-12-07",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "83054857ffd007de509627ff64c49bf5"
+    },
+    {
+      "ad_id": "120247921507890449",
+      "nome": "SM · 2026-12-07-v5 · Q2-sem",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-12-07-v5",
+      "estilo": "tipografico",
+      "gancho": "59-anos",
+      "rosto": false,
+      "par_ab": "Q2",
+      "conjunto_id": "120247111995300449",
+      "status": "ACTIVE",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-12-07",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "894359dbaf4c8bf307ce25d0ac9efdb6"
+    },
+    {
+      "ad_id": "120247921508440449",
+      "nome": "SM · 2026-12-07-v5 · Q4-rosto",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-12-07-v5",
+      "estilo": "retrato",
+      "gancho": "cnpj",
+      "rosto": true,
+      "par_ab": "Q4",
+      "conjunto_id": "120247111995300449",
+      "status": "ACTIVE",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-12-07",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "7c745b45f74c88ea6ee898f29961b716"
+    },
+    {
+      "ad_id": "120247921508880449",
+      "nome": "SM · 2026-12-07-v5 · Q4-sem",
+      "origem": "skill",
+      "formato": "imagem",
+      "lote": "2026-12-07-v5",
+      "estilo": "tipografico",
+      "gancho": "cnpj",
+      "rosto": false,
+      "par_ab": "Q4",
+      "conjunto_id": "120247111995300449",
+      "status": "ACTIVE",
+      "gasto": 0,
+      "conversas": 0,
+      "criado_em": "2026-12-07",
+      "stories": "so_feed",
+      "saudacao_whatsapp": true,
+      "image_hash": "18ba513038ca48aa2d0b05207937cfcd"
     }
   ],
   "frases_usadas": [
@@ -363,7 +481,7 @@
   ],
   "semanas_dentro_da_meta": 2,
   "primeira_execucao_feita": true,
-  "orcamento_diario": 49.0,
+  "orcamento_diario": 47.0,
   "teto_mensal": 1500.0,
   "conjunto_reels_id": "120247219210340449",
   "conjunto_reels_teto_diario": 6.0,
@@ -385,7 +503,12 @@
     ]
   },
   "regras_texto": [
-    "A manchete sempre diz 'plano de saúde' por extenso (nunca só 'plano'), para ficar claro do que se trata (Mateus, 09/11/2026)."
+    "A manchete sempre diz 'plano de saúde' por extenso (nunca só 'plano'), para ficar claro do que se trata (Mateus, 09/11/2026).",
+    "Nunca chamamento na arte nem no texto principal: nada de 'envie', 'mande', 'fale com a gente', 'converse', 'a gente analisa/explica/faz'. O botão de WhatsApp da Meta já faz o convite; o texto só informa (Mateus, 07/12/2026, Provimento 205).",
+    "texto_principal termina com 'Cada contrato exige análise própria.'; titulo_link (texto ao lado do botão) = 'Serra Montenegro Advocacia'.",
+    "Nunca usar foto da Rita em anúncio (Mateus, 07/12/2026). Rosto só do Mateus; sempre testar par com e sem rosto, mesmo texto.",
+    "Linha visual vigente: 'alto padrão' (motor/render_v5.py) — paleta do escritório, serifa grande, dourado só de acento, assinatura Mateus Serra · Advogado · OAB/AP 6612, marca uma vez. Proibido: visual de caderno/papelzinho, cores saturadas, colagem pop (vetados pelo Mateus em 07/12).",
+    "Stories/Reels 9:16: texto e rosto só dentro da área de segurança (topo 270px, base 672px, laterais 65px)."
   ],
   "historico_semanas": [
     {
@@ -419,7 +542,7 @@
       "escala": "não (teto de dezembro não comporta; orçamento reduzido de R$ 50 para R$ 49/dia)"
     }
   ],
-  "stories_motivo": "Decidido em 30/11/2026 sem tentativa: a arte de stories por posicionamento só sai pelo ads_create_creative, que não leva a saudação do WhatsApp (obrigatória desde 09/11) e recusa clique-para-WhatsApp nesta conta (26/10). Seguir só com o feed.",
+  "stories_motivo": "Decidido em 30/11/2026 sem tentativa: a arte de stories por posicionamento só sai pelo ads_create_creative, que não leva a saudação do WhatsApp (obrigatória desde 09/11) e recusa clique-para-WhatsApp nesta conta (26/10). Seguir só com o feed. | 07/12: artes de stories já são geradas (lotes/2026-12-07-v5/*-stories.jpg), mas seguem sem subir: o único caminho com arte por posicionamento (ads_create_creative) perde a saudação do WhatsApp. Decisão pendente com o Mateus.",
   "reserva": [
     {
       "lote": "2026-12-07",
@@ -465,7 +588,9 @@
       "conferido_em": [
         "2026-12-07"
       ],
-      "situacao_07_12": "Sem mudança: a alteração pendente no conjunto continua lá (ninguém mexeu na conta desde 30/11, só cobranças) e o rascunho E2 de 30/11 segue com o erro 3858634."
+      "situacao_07_12": "Sem mudança: a alteração pendente no conjunto continua lá (ninguém mexeu na conta desde 30/11, só cobranças) e o rascunho E2 de 30/11 segue com o erro 3858634.",
+      "resolvido_em": "2026-12-07",
+      "solucao": "Mateus verificou a empresa; conjunto principal recebeu regional_regulation_identities (beneficiário e pagador = 1516915486968647 \"Serra Montenegro\", VERIFIED) e regional_regulated_categories = [VOLUNTARY_VERIFICATION], sem GLOBAL_FINSERV."
     },
     {
       "desde": "2026-12-07",
@@ -482,7 +607,9 @@
       ]
     },
     "desde": "2026-11-11T11:04-03:00",
-    "publicado": false
+    "publicado": true,
+    "resolvido_em": "2026-12-07",
+    "nota": "Substituído: publicado só VOLUNTARY_VERIFICATION + identidade verificada; GLOBAL_FINSERV descartado (plano de saúde não é serviço financeiro)."
   },
   "meses": {
     "2026-11": {
@@ -490,5 +617,9 @@
       "conversas": 193,
       "custo": 6.8
     }
+  },
+  "anunciante_verificado": {
+    "verification_entity_id": "1516915486968647",
+    "nome": "Serra Montenegro"
   }
 }
