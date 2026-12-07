@@ -356,7 +356,10 @@
     "O plano de saúde já não cabe no bolso?",
     "O plano de saúde pode estar cobrando a mais?",
     "Seu plano de saúde subiu dentro da lei?",
-    "Boleto do plano de saúde subiu de novo?"
+    "Boleto do plano de saúde subiu de novo?",
+    "Seu plano de saúde subiu e você não sabe se é legal?",
+    "O plano de saúde subiu muito aos 59?",
+    "Plano de saúde no CNPJ, só com a família?"
   ],
   "semanas_dentro_da_meta": 2,
   "primeira_execucao_feita": true,

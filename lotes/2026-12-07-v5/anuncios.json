@@ -1,0 +1,92 @@
+{
+  "versao": 2,
+  "data": "2026-12-07-v5",
+  "commit_imagens": "602285d0a087e15aee3a7b98ef7359529b96b0b1",
+  "nota": "Lote pedido pelo Mateus no chat (07/12). Linha 'alto padrão'; sem foto da Rita; sem chamamento na arte e no texto principal (o botão faz o convite); stories na área de segurança 9:16. Teste A/B com e sem rosto por tema. Substitui o lote automático 2026-12-07 (que tinha a Rita) — aquele não deve ser subido.",
+  "anuncios": [
+    {
+      "id": "2026-12-07-v5-Q1-rosto",
+      "estilo": "retrato",
+      "gancho": "legalidade",
+      "rosto": true,
+      "par_ab": "2026-12-07-v5-Q1-sem",
+      "titulo": "Seu plano de saúde subiu e você não sabe se é legal?",
+      "texto_principal": "Nem todo reajuste de plano de saúde é permitido. A lei e os tribunais fixam limites. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q1-rosto-feed.jpg",
+      "arquivo_stories": "Q1-rosto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q1-rosto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q1-rosto-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-v5-Q1-sem",
+      "estilo": "clausula",
+      "gancho": "legalidade",
+      "rosto": false,
+      "par_ab": "2026-12-07-v5-Q1-rosto",
+      "titulo": "Seu plano de saúde subiu e você não sabe se é legal?",
+      "texto_principal": "Nem todo reajuste de plano de saúde é permitido. A lei e os tribunais fixam limites. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q1-sem-feed.jpg",
+      "arquivo_stories": "Q1-sem-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q1-sem-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q1-sem-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-v5-Q2-rosto",
+      "estilo": "editorial",
+      "gancho": "59-anos",
+      "rosto": true,
+      "par_ab": "2026-12-07-v5-Q2-sem",
+      "titulo": "O plano de saúde subiu muito aos 59?",
+      "texto_principal": "O reajuste do plano de saúde na faixa dos 59 anos tem limites na lei. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q2-rosto-feed.jpg",
+      "arquivo_stories": "Q2-rosto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q2-rosto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q2-rosto-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-v5-Q2-sem",
+      "estilo": "tipografico",
+      "gancho": "59-anos",
+      "rosto": false,
+      "par_ab": "2026-12-07-v5-Q2-rosto",
+      "titulo": "O plano de saúde subiu muito aos 59?",
+      "texto_principal": "O reajuste do plano de saúde na faixa dos 59 anos tem limites na lei. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q2-sem-feed.jpg",
+      "arquivo_stories": "Q2-sem-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q2-sem-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q2-sem-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-v5-Q4-rosto",
+      "estilo": "retrato",
+      "gancho": "cnpj",
+      "rosto": true,
+      "par_ab": "2026-12-07-v5-Q4-sem",
+      "titulo": "Plano de saúde no CNPJ, só com a família?",
+      "texto_principal": "Plano de saúde no CNPJ, com poucas vidas, também tem regras de reajuste. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q4-rosto-feed.jpg",
+      "arquivo_stories": "Q4-rosto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q4-rosto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q4-rosto-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-v5-Q4-sem",
+      "estilo": "tipografico",
+      "gancho": "cnpj",
+      "rosto": false,
+      "par_ab": "2026-12-07-v5-Q4-rosto",
+      "titulo": "Plano de saúde no CNPJ, só com a família?",
+      "texto_principal": "Plano de saúde no CNPJ, com poucas vidas, também tem regras de reajuste. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q4-sem-feed.jpg",
+      "arquivo_stories": "Q4-sem-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q4-sem-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/602285d0a087e15aee3a7b98ef7359529b96b0b1/lotes/2026-12-07-v5/Q4-sem-stories.jpg"
+    }
+  ]
+}
