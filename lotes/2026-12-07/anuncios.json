@@ -1,0 +1,44 @@
+{
+  "versao": 2,
+  "data": "2026-12-07",
+  "commit_imagens": "752b3d3cd0b8021ef8d83391c60985bf9db838be",
+  "nota": "Ganchos pela qualidade do Mirante (07/12): pagando-mais trouxe o único cliente identificado de anúncio (R$ 1.290 em honorários) e vai no estilo de maior custo por conversa (autoridade); pergunta trouxe a lead qualificada de 26/10 e testa no estilo selos; boleto é o 'fraco' com menos 'nada' entre os maduros. caro-demais fica de fora: 30 leads maduras, 0 qualificadas, metade sem resultado.",
+  "anuncios": [
+    {
+      "id": "2026-12-07-E1",
+      "estilo": "autoridade",
+      "gancho": "pagando-mais",
+      "titulo": "O plano de saúde pode estar cobrando a mais?",
+      "texto_principal": "Você paga o plano de saúde, seu ou dos seus pais? Pode estar pagando a mais. Separe o boleto e fale com a gente no WhatsApp.",
+      "titulo_link": "Fale com a gente no WhatsApp",
+      "arquivo_feed": "E1-autoridade-feed.jpg",
+      "arquivo_stories": "E1-autoridade-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/752b3d3cd0b8021ef8d83391c60985bf9db838be/lotes/2026-12-07/E1-autoridade-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/752b3d3cd0b8021ef8d83391c60985bf9db838be/lotes/2026-12-07/E1-autoridade-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-E2",
+      "estilo": "selos",
+      "gancho": "pergunta",
+      "titulo": "Seu plano de saúde subiu dentro da lei?",
+      "texto_principal": "O plano de saúde, seu ou dos seus pais, subiu e você não sabe se foi legal? Tenha o boleto em mãos e fale no WhatsApp.",
+      "titulo_link": "Fale com a gente no WhatsApp",
+      "arquivo_feed": "E2-selos-feed.jpg",
+      "arquivo_stories": "E2-selos-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/752b3d3cd0b8021ef8d83391c60985bf9db838be/lotes/2026-12-07/E2-selos-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/752b3d3cd0b8021ef8d83391c60985bf9db838be/lotes/2026-12-07/E2-selos-stories.jpg"
+    },
+    {
+      "id": "2026-12-07-E3",
+      "estilo": "boleto",
+      "gancho": "boleto",
+      "titulo": "Boleto do plano de saúde subiu de novo?",
+      "texto_principal": "O boleto do plano de saúde, seu ou dos seus pais, subiu de novo? Separe o antigo e o atual e fale com a gente no WhatsApp.",
+      "titulo_link": "Fale com a gente no WhatsApp",
+      "arquivo_feed": "E3-boleto-feed.jpg",
+      "arquivo_stories": "E3-boleto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/752b3d3cd0b8021ef8d83391c60985bf9db838be/lotes/2026-12-07/E3-boleto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/752b3d3cd0b8021ef8d83391c60985bf9db838be/lotes/2026-12-07/E3-boleto-stories.jpg"
+    }
+  ]
+}

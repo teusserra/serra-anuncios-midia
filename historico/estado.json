@@ -352,7 +352,10 @@
     "Pagando a mais no plano de saúde?",
     "Seu plano de saúde subiu sem explicação?",
     "Você paga a mais no plano de saúde?",
-    "O plano de saúde já não cabe no bolso?"
+    "O plano de saúde já não cabe no bolso?",
+    "O plano de saúde pode estar cobrando a mais?",
+    "Seu plano de saúde subiu dentro da lei?",
+    "Boleto do plano de saúde subiu de novo?"
   ],
   "semanas_dentro_da_meta": 1,
   "primeira_execucao_feita": true,
