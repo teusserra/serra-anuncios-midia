@@ -1,0 +1,80 @@
+{
+ "versoes": [
+  {
+   "id": "Q1-rosto",
+   "estilo": "retrato",
+   "kicker": "Reajuste de plano de saúde",
+   "fs": 76,
+   "titulo": "Seu *plano de saúde* subiu e você não sabe se é legal?",
+   "sub": "Nem todo reajuste é permitido. *Cada contrato tem regras próprias.*",
+   "texto_principal": "Nem todo reajuste de plano de saúde é permitido. A lei e os tribunais fixam limites. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q1-sem",
+   "estilo": "clausula",
+   "kicker": "Reajuste de plano de saúde",
+   "clausula": "Cláusula de reajuste",
+   "selo": "ANÁLISE\nJURÍDICA",
+   "fs": 76,
+   "titulo": "Seu *plano de saúde* subiu e você não sabe se é legal?",
+   "sub": "Nem todo reajuste é permitido. *Cada contrato tem regras próprias.*",
+   "texto_principal": "Nem todo reajuste de plano de saúde é permitido. A lei e os tribunais fixam limites. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q2-rosto",
+   "estilo": "editorial",
+   "kicker": "Reajuste por idade",
+   "kicker_num": "Faixa etária",
+   "num": "59",
+   "legenda_num": "A última faixa de idade do plano de saúde.",
+   "fs": 84,
+   "titulo": "O *plano de saúde* subiu muito aos 59?",
+   "sub": "O aumento da última faixa de idade *tem limites na lei.*",
+   "texto_principal": "O reajuste do plano de saúde na faixa dos 59 anos tem limites na lei. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q2-sem",
+   "estilo": "tipografico",
+   "kicker": "Reajuste por idade",
+   "num": "59",
+   "fs_num": 560,
+   "y_num": 70,
+   "fs": 90,
+   "titulo": "O *plano de saúde* subiu muito aos 59?",
+   "sub": "O aumento da última faixa de idade *tem limites na lei.*",
+   "texto_principal": "O reajuste do plano de saúde na faixa dos 59 anos tem limites na lei. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q4-rosto",
+   "estilo": "retrato",
+   "paleta": {
+    "fundo": "#1f2420",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Plano empresarial",
+   "fs": 82,
+   "titulo": "*Plano de saúde* no CNPJ, só com a família?",
+   "sub": "Contrato empresarial pequeno *também tem regras de reajuste.*",
+   "texto_principal": "Plano de saúde no CNPJ, com poucas vidas, também tem regras de reajuste. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q4-sem",
+   "estilo": "tipografico",
+   "paleta": {
+    "fundo": "#2c3428",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Plano empresarial",
+   "num": "CNPJ",
+   "fs_num": 330,
+   "y_num": 150,
+   "x_num": 70,
+   "fs": 88,
+   "titulo": "*Plano de saúde* no CNPJ, só com a família?",
+   "sub": "Contrato empresarial pequeno *também tem regras de reajuste.*",
+   "texto_principal": "Plano de saúde no CNPJ, com poucas vidas, também tem regras de reajuste. Cada contrato exige análise própria."
+  }
+ ]
+}
