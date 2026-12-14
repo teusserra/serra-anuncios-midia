@@ -1,0 +1,92 @@
+{
+ "versoes": [
+  {
+   "id": "Q3-rosto",
+   "estilo": "retrato",
+   "gancho": "acumulados",
+   "kicker": "Reajustes acumulados",
+   "fs": 88,
+   "titulo": "O *plano de saúde* subiu ano após ano?",
+   "sub": "Um aumento indevido antigo *continua no valor de hoje.*",
+   "texto_principal": "Reajustes do plano de saúde se somam: um aumento indevido antigo segue no valor de hoje. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q3-sem",
+   "estilo": "linha_tempo",
+   "gancho": "acumulados",
+   "kicker": "Reajustes acumulados",
+   "anos": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "fs": 86,
+   "titulo": "O *plano de saúde* subiu ano após ano?",
+   "sub": "Um aumento indevido antigo *continua no valor de hoje.*",
+   "texto_principal": "Reajustes do plano de saúde se somam: um aumento indevido antigo segue no valor de hoje. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q5-rosto",
+   "estilo": "retrato",
+   "gancho": "pagando-mais",
+   "kicker": "Mensalidade do plano",
+   "fs": 74,
+   "titulo": "Quanto do seu *plano de saúde* pode ser reajuste indevido?",
+   "sub": "Um reajuste fora das regras *pesa na mensalidade todo mês.*",
+   "texto_principal": "Um reajuste fora da lei ou do contrato pesa todo mês no boleto do plano de saúde. Cada contrato exige análise própria.",
+   "paleta": {
+    "fundo": "#333236",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   }
+  },
+  {
+   "id": "Q5-sem",
+   "estilo": "clausula",
+   "gancho": "pagando-mais",
+   "kicker": "Mensalidade do plano",
+   "clausula": "Valor da mensalidade",
+   "selo": "LEI E\nCONTRATO",
+   "fs": 74,
+   "titulo": "Quanto do seu *plano de saúde* pode ser reajuste indevido?",
+   "sub": "Um reajuste fora das regras *pesa na mensalidade todo mês.*",
+   "texto_principal": "Um reajuste fora da lei ou do contrato pesa todo mês no boleto do plano de saúde. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q6-rosto",
+   "estilo": "retrato",
+   "gancho": "plano-dos-pais",
+   "paleta": {
+    "fundo": "#2c3428",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Plano dos pais",
+   "fs": 82,
+   "titulo": "Você cuida do *plano de saúde* dos seus pais?",
+   "sub": "Reajuste por idade e reajuste anual *têm regras na lei e no contrato.*",
+   "texto_principal": "Reajustes do plano de saúde dos pais, por idade ou anuais, têm regras na lei. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q6-sem",
+   "estilo": "tipografico",
+   "gancho": "plano-dos-pais",
+   "paleta": {
+    "fundo": "#1f2420",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Plano dos pais",
+   "num": "Pais",
+   "fs_num": 360,
+   "y_num": 150,
+   "x_num": 70,
+   "fs": 86,
+   "titulo": "Você cuida do *plano de saúde* dos seus pais?",
+   "sub": "Reajuste por idade e reajuste anual *têm regras na lei e no contrato.*",
+   "texto_principal": "Reajustes do plano de saúde dos pais, por idade ou anuais, têm regras na lei. Cada contrato exige análise própria."
+  }
+ ]
+}

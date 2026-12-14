@@ -1,0 +1,92 @@
+{
+  "versao": 2,
+  "data": "2026-12-14",
+  "commit_imagens": "0a15b3d43034fb71c4cd389952bfb1eb4559f35e",
+  "nota": "Rodada automática de 14/12. Linha 'alto padrão' (motor v5); sem foto da Rita; sem chamamento; stories conferidos com a máscara 9:16. Temas: Q3 reajustes acumulados (nunca testado), Q6 plano dos pais (quem paga o plano dos pais), Q5 cobrança a mais (variação do gancho 'pagando-mais', o único que trouxe cliente identificado). Ordem = prioridade de entrada.",
+  "anuncios": [
+    {
+      "id": "2026-12-14-Q3-rosto",
+      "estilo": "retrato",
+      "gancho": "acumulados",
+      "rosto": true,
+      "par_ab": "2026-12-14-Q3-sem",
+      "titulo": "O plano de saúde subiu ano após ano?",
+      "texto_principal": "Reajustes do plano de saúde se somam: um aumento indevido antigo segue no valor de hoje. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q3-rosto-feed.jpg",
+      "arquivo_stories": "Q3-rosto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q3-rosto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q3-rosto-stories.jpg"
+    },
+    {
+      "id": "2026-12-14-Q6-rosto",
+      "estilo": "retrato",
+      "gancho": "plano-dos-pais",
+      "rosto": true,
+      "par_ab": "2026-12-14-Q6-sem",
+      "titulo": "Você cuida do plano de saúde dos seus pais?",
+      "texto_principal": "Reajustes do plano de saúde dos pais, por idade ou anuais, têm regras na lei. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q6-rosto-feed.jpg",
+      "arquivo_stories": "Q6-rosto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q6-rosto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q6-rosto-stories.jpg"
+    },
+    {
+      "id": "2026-12-14-Q5-rosto",
+      "estilo": "retrato",
+      "gancho": "pagando-mais",
+      "rosto": true,
+      "par_ab": "2026-12-14-Q5-sem",
+      "titulo": "Quanto do seu plano de saúde pode ser reajuste indevido?",
+      "texto_principal": "Um reajuste fora da lei ou do contrato pesa todo mês no boleto do plano de saúde. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q5-rosto-feed.jpg",
+      "arquivo_stories": "Q5-rosto-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q5-rosto-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q5-rosto-stories.jpg"
+    },
+    {
+      "id": "2026-12-14-Q3-sem",
+      "estilo": "linha_tempo",
+      "gancho": "acumulados",
+      "rosto": false,
+      "par_ab": "2026-12-14-Q3-rosto",
+      "titulo": "O plano de saúde subiu ano após ano?",
+      "texto_principal": "Reajustes do plano de saúde se somam: um aumento indevido antigo segue no valor de hoje. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q3-sem-feed.jpg",
+      "arquivo_stories": "Q3-sem-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q3-sem-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q3-sem-stories.jpg"
+    },
+    {
+      "id": "2026-12-14-Q6-sem",
+      "estilo": "tipografico",
+      "gancho": "plano-dos-pais",
+      "rosto": false,
+      "par_ab": "2026-12-14-Q6-rosto",
+      "titulo": "Você cuida do plano de saúde dos seus pais?",
+      "texto_principal": "Reajustes do plano de saúde dos pais, por idade ou anuais, têm regras na lei. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q6-sem-feed.jpg",
+      "arquivo_stories": "Q6-sem-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q6-sem-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q6-sem-stories.jpg"
+    },
+    {
+      "id": "2026-12-14-Q5-sem",
+      "estilo": "clausula",
+      "gancho": "pagando-mais",
+      "rosto": false,
+      "par_ab": "2026-12-14-Q5-rosto",
+      "titulo": "Quanto do seu plano de saúde pode ser reajuste indevido?",
+      "texto_principal": "Um reajuste fora da lei ou do contrato pesa todo mês no boleto do plano de saúde. Cada contrato exige análise própria.",
+      "titulo_link": "Serra Montenegro Advocacia",
+      "arquivo_feed": "Q5-sem-feed.jpg",
+      "arquivo_stories": "Q5-sem-stories.jpg",
+      "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q5-sem-feed.jpg",
+      "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/0a15b3d43034fb71c4cd389952bfb1eb4559f35e/lotes/2026-12-14/Q5-sem-stories.jpg"
+    }
+  ]
+}
