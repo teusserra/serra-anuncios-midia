@@ -1,0 +1,92 @@
+{
+ "versao": 2,
+ "data": "2026-12-21",
+ "commit_imagens": "70b0716c40a7f416580799cb472f6bd4fdccf4c4",
+ "nota": "Rodada automática de 21/12. Linha 'alto padrão' (motor v5); sem foto da Rita; sem chamamento; stories conferidos com a máscara 9:16 (texto, assinatura e rosto na área segura; só o desenho de fundo — R$, %, cartão do contrato — encosta no topo). Temas: Q8 plano coletivo por adesão (associação/sindicato, nunca testado), Q9 carta de reajuste (fala com quem já tem a carta em mãos, nunca testado), Q7 cobrança acima do devido (variação do 'pagando-mais', o único gancho com cliente identificado no Mirante). Ordem = prioridade de entrada.",
+ "anuncios": [
+  {
+   "id": "2026-12-21-Q8-rosto",
+   "estilo": "retrato",
+   "gancho": "adesao",
+   "rosto": true,
+   "par_ab": "2026-12-21-Q8-sem",
+   "titulo": "Seu plano de saúde é de associação ou sindicato?",
+   "texto_principal": "Plano de saúde de associação ou sindicato (coletivo por adesão) tem regras de reajuste. Cada contrato exige análise própria.",
+   "titulo_link": "Serra Montenegro Advocacia",
+   "arquivo_feed": "Q8-rosto-feed.jpg",
+   "arquivo_stories": "Q8-rosto-stories.jpg",
+   "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q8-rosto-feed.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q8-rosto-stories.jpg"
+  },
+  {
+   "id": "2026-12-21-Q9-rosto",
+   "estilo": "retrato",
+   "gancho": "carta-reajuste",
+   "rosto": true,
+   "par_ab": "2026-12-21-Q9-sem",
+   "titulo": "Chegou a carta de reajuste do plano de saúde?",
+   "texto_principal": "A carta de reajuste do plano de saúde traz o percentual aplicado. Nem todo é permitido. Cada contrato exige análise própria.",
+   "titulo_link": "Serra Montenegro Advocacia",
+   "arquivo_feed": "Q9-rosto-feed.jpg",
+   "arquivo_stories": "Q9-rosto-stories.jpg",
+   "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q9-rosto-feed.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q9-rosto-stories.jpg"
+  },
+  {
+   "id": "2026-12-21-Q7-rosto",
+   "estilo": "retrato",
+   "gancho": "pagando-mais",
+   "rosto": true,
+   "par_ab": "2026-12-21-Q7-sem",
+   "titulo": "Seu plano de saúde cobra acima do devido?",
+   "texto_principal": "Reajuste fora da lei ou do contrato pode deixar o plano de saúde acima do devido. Cada contrato exige análise própria.",
+   "titulo_link": "Serra Montenegro Advocacia",
+   "arquivo_feed": "Q7-rosto-feed.jpg",
+   "arquivo_stories": "Q7-rosto-stories.jpg",
+   "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q7-rosto-feed.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q7-rosto-stories.jpg"
+  },
+  {
+   "id": "2026-12-21-Q8-sem",
+   "estilo": "clausula",
+   "gancho": "adesao",
+   "rosto": false,
+   "par_ab": "2026-12-21-Q8-rosto",
+   "titulo": "Seu plano de saúde é de associação ou sindicato?",
+   "texto_principal": "Plano de saúde de associação ou sindicato (coletivo por adesão) tem regras de reajuste. Cada contrato exige análise própria.",
+   "titulo_link": "Serra Montenegro Advocacia",
+   "arquivo_feed": "Q8-sem-feed.jpg",
+   "arquivo_stories": "Q8-sem-stories.jpg",
+   "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q8-sem-feed.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q8-sem-stories.jpg"
+  },
+  {
+   "id": "2026-12-21-Q9-sem",
+   "estilo": "tipografico",
+   "gancho": "carta-reajuste",
+   "rosto": false,
+   "par_ab": "2026-12-21-Q9-rosto",
+   "titulo": "Chegou a carta de reajuste do plano de saúde?",
+   "texto_principal": "A carta de reajuste do plano de saúde traz o percentual aplicado. Nem todo é permitido. Cada contrato exige análise própria.",
+   "titulo_link": "Serra Montenegro Advocacia",
+   "arquivo_feed": "Q9-sem-feed.jpg",
+   "arquivo_stories": "Q9-sem-stories.jpg",
+   "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q9-sem-feed.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q9-sem-stories.jpg"
+  },
+  {
+   "id": "2026-12-21-Q7-sem",
+   "estilo": "tipografico",
+   "gancho": "pagando-mais",
+   "rosto": false,
+   "par_ab": "2026-12-21-Q7-rosto",
+   "titulo": "Seu plano de saúde cobra acima do devido?",
+   "texto_principal": "Reajuste fora da lei ou do contrato pode deixar o plano de saúde acima do devido. Cada contrato exige análise própria.",
+   "titulo_link": "Serra Montenegro Advocacia",
+   "arquivo_feed": "Q7-sem-feed.jpg",
+   "arquivo_stories": "Q7-sem-stories.jpg",
+   "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q7-sem-feed.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/70b0716c40a7f416580799cb472f6bd4fdccf4c4/lotes/2026-12-21/Q7-sem-stories.jpg"
+  }
+ ]
+}

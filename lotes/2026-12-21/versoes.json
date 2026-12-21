@@ -1,0 +1,99 @@
+{
+ "versoes": [
+  {
+   "id": "Q7-rosto",
+   "estilo": "retrato",
+   "gancho": "pagando-mais",
+   "kicker": "Valor da mensalidade",
+   "fs": 86,
+   "titulo": "Seu *plano de saúde* cobra acima do devido?",
+   "sub": "Reajuste fora da lei ou do contrato *pode ser questionado.*",
+   "texto_principal": "Reajuste fora da lei ou do contrato pode deixar o plano de saúde acima do devido. Cada contrato exige análise própria.",
+   "paleta": {
+    "fundo": "#1f2420",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   }
+  },
+  {
+   "id": "Q7-sem",
+   "estilo": "tipografico",
+   "gancho": "pagando-mais",
+   "paleta": {
+    "fundo": "#333236",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Valor da mensalidade",
+   "num": "R$",
+   "fs_num": 470,
+   "y_num": 110,
+   "x_num": 80,
+   "fs": 88,
+   "titulo": "Seu *plano de saúde* cobra acima do devido?",
+   "sub": "Reajuste fora da lei ou do contrato *pode ser questionado.*",
+   "texto_principal": "Reajuste fora da lei ou do contrato pode deixar o plano de saúde acima do devido. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q8-rosto",
+   "estilo": "retrato",
+   "gancho": "adesao",
+   "paleta": {
+    "fundo": "#2c3428",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Plano coletivo por adesão",
+   "fs": 82,
+   "titulo": "Seu *plano de saúde* é de associação ou sindicato?",
+   "sub": "Plano coletivo por adesão *também tem regras de reajuste.*",
+   "texto_principal": "Plano de saúde de associação ou sindicato (coletivo por adesão) tem regras de reajuste. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q8-sem",
+   "estilo": "clausula",
+   "gancho": "adesao",
+   "kicker": "Plano coletivo por adesão",
+   "clausula": "Coletivo por adesão",
+   "selo": "REGRAS DO\nREAJUSTE",
+   "fs": 80,
+   "titulo": "Seu *plano de saúde* é de associação ou sindicato?",
+   "sub": "Plano coletivo por adesão *também tem regras de reajuste.*",
+   "texto_principal": "Plano de saúde de associação ou sindicato (coletivo por adesão) tem regras de reajuste. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q9-rosto",
+   "estilo": "retrato",
+   "gancho": "carta-reajuste",
+   "paleta": {
+    "fundo": "#333236",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Carta de reajuste",
+   "fs": 78,
+   "titulo": "Chegou a carta de reajuste do *plano de saúde*?",
+   "sub": "Ela informa o percentual aplicado. *Nem todo percentual é permitido.*",
+   "texto_principal": "A carta de reajuste do plano de saúde traz o percentual aplicado. Nem todo é permitido. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q9-sem",
+   "estilo": "tipografico",
+   "gancho": "carta-reajuste",
+   "paleta": {
+    "fundo": "#1f2420",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "kicker": "Carta de reajuste",
+   "num": "%",
+   "fs_num": 560,
+   "y_num": 70,
+   "x_num": 90,
+   "fs": 78,
+   "titulo": "Chegou a carta de reajuste do *plano de saúde*?",
+   "sub": "Ela informa o percentual aplicado. *Nem todo percentual é permitido.*",
+   "texto_principal": "A carta de reajuste do plano de saúde traz o percentual aplicado. Nem todo é permitido. Cada contrato exige análise própria."
+  }
+ ]
+}
