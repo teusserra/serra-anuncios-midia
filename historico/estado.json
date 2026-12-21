@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-14",
+ "atualizado_em": "2026-12-21",
  "conta": "1121095817536023",
  "campanha_id": "120247111995320449",
  "conjunto_id": "120247111995300449",
@@ -55,7 +55,7 @@
    "conversas": 7,
    "nota": "Pausado em 09/11/2026 a pedido do Mateus (carrossel; limite de 6 ativos)",
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "cedo",
     "leads": 1,
     "maduras": 1,
@@ -117,16 +117,16 @@
    "criado_em": "2026-10-27",
    "stories": "so_feed",
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "traz_parceiro",
     "leads": 24,
-    "maduras": 16,
+    "maduras": 23,
     "respondeu": 10,
-    "qualificadas": 1,
+    "qualificadas": 0,
     "clientes": 0,
-    "parceiro": 3,
-    "nada": 8,
-    "custo_por_qualificada": 333.13
+    "parceiro": 4,
+    "nada": 14,
+    "custo_por_qualificada": null
    },
    "nota": "pausado 07/12: substituído pelo lote v5 (teste A/B com e sem rosto)"
   },
@@ -145,15 +145,15 @@
    "criado_em": "2026-10-27",
    "stories": "so_feed",
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "fraco",
     "leads": 71,
-    "maduras": 53,
+    "maduras": 70,
     "respondeu": 33,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 2,
-    "nada": 31,
+    "nada": 41,
     "custo_por_qualificada": null
    },
    "nota": "pausado 07/12 pelo Mateus no chat (foto da Rita atraía público errado; nunca mais usar o rosto da Rita)"
@@ -173,7 +173,7 @@
    "criado_em": "2026-10-27",
    "stories": "so_feed",
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "fraco",
     "leads": 25,
     "maduras": 24,
@@ -195,7 +195,7 @@
    "estilo": null,
    "conjunto_id": "120247219210340449",
    "status": "ACTIVE",
-   "gasto": 22.72,
+   "gasto": 24.91,
    "conversas": 0,
    "criado_em": "2026-10-27",
    "copia_de": "120247127241200449"
@@ -300,7 +300,7 @@
    "stories": "so_feed",
    "saudacao_whatsapp": true,
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "cedo",
     "leads": 2,
     "maduras": 2,
@@ -481,8 +481,8 @@
    "par_ab": "Q1",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 14.29,
-   "conversas": 5,
+   "gasto": 82.64,
+   "conversas": 13,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
@@ -491,14 +491,14 @@
    "creative_id": "995619993236874",
    "image_hash_stories": "7c7df897d3fcbbf5cd2abfac8cae9ca3",
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "cedo",
-    "leads": 5,
-    "maduras": 0,
-    "respondeu": 1,
+    "leads": 10,
+    "maduras": 1,
+    "respondeu": 2,
     "qualificadas": 0,
     "clientes": 0,
-    "parceiro": 0,
+    "parceiro": 1,
     "nada": 0,
     "custo_por_qualificada": null
    }
@@ -515,15 +515,27 @@
    "par_ab": "Q1",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 0.28,
-   "conversas": 0,
+   "gasto": 19.81,
+   "conversas": 1,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
    "image_hash": "3a8db40a64278c52c1e1a57c1b1261ae",
    "nota": "Criativo com arte por posicionamento (ads_create_creative + placement_customizations). Sem saudação própria: vale a saudação padrão da Página.",
    "creative_id": "1710491414422215",
-   "image_hash_stories": "14e573e8cbaf7fe68b94aee07b618d1f"
+   "image_hash_stories": "14e573e8cbaf7fe68b94aee07b618d1f",
+   "qualidade": {
+    "em": "2026-12-21",
+    "veredito": "cedo",
+    "leads": 1,
+    "maduras": 0,
+    "respondeu": 1,
+    "qualificadas": 0,
+    "clientes": 0,
+    "parceiro": 0,
+    "nada": 0,
+    "custo_por_qualificada": null
+   }
   },
   {
    "ad_id": "120247921587940449",
@@ -537,7 +549,7 @@
    "par_ab": "Q2",
    "conjunto_id": "120247111995300449",
    "status": "PAUSED",
-   "gasto": 247.97,
+   "gasto": 248.03,
    "conversas": 21,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
@@ -547,7 +559,7 @@
    "creative_id": "1522647566453648",
    "image_hash_stories": "9f065647acf650a82f269f3517bf06b3",
    "qualidade": {
-    "em": "2026-12-14",
+    "em": "2026-12-21",
     "veredito": "cedo",
     "leads": 15,
     "maduras": 0,
@@ -571,15 +583,27 @@
    "par_ab": "Q2",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 10.33,
-   "conversas": 0,
+   "gasto": 36.95,
+   "conversas": 6,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
    "image_hash": "894359dbaf4c8bf307ce25d0ac9efdb6",
    "nota": "Criativo com arte por posicionamento (ads_create_creative + placement_customizations). Sem saudação própria: vale a saudação padrão da Página.",
    "creative_id": "1661954632062344",
-   "image_hash_stories": "f94268fc9f34451550a8d0b41f6f2e04"
+   "image_hash_stories": "f94268fc9f34451550a8d0b41f6f2e04",
+   "qualidade": {
+    "em": "2026-12-21",
+    "veredito": "cedo",
+    "leads": 5,
+    "maduras": 0,
+    "respondeu": 1,
+    "qualificadas": 0,
+    "clientes": 0,
+    "parceiro": 0,
+    "nada": 0,
+    "custo_por_qualificada": null
+   }
   },
   {
    "ad_id": "120247921588710449",
@@ -593,7 +617,7 @@
    "par_ab": "Q4",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 0.4,
+   "gasto": 1.76,
    "conversas": 0,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
@@ -615,15 +639,27 @@
    "par_ab": "Q4",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 2.55,
-   "conversas": 0,
+   "gasto": 15.89,
+   "conversas": 1,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
    "image_hash": "18ba513038ca48aa2d0b05207937cfcd",
    "nota": "Criativo com arte por posicionamento (ads_create_creative + placement_customizations). Sem saudação própria: vale a saudação padrão da Página.",
    "creative_id": "2981391072216641",
-   "image_hash_stories": "21bb3916acc564c8598affcd36b006b6"
+   "image_hash_stories": "21bb3916acc564c8598affcd36b006b6",
+   "qualidade": {
+    "em": "2026-12-21",
+    "veredito": "cedo",
+    "leads": 1,
+    "maduras": 0,
+    "respondeu": 1,
+    "qualificadas": 0,
+    "clientes": 0,
+    "parceiro": 0,
+    "nada": 0,
+    "custo_por_qualificada": null
+   }
   },
   {
    "ad_id": "120248022972130449",
@@ -635,11 +671,23 @@
    "estilo": "retrato",
    "rosto": true,
    "status": "ACTIVE",
-   "gasto": 0,
-   "conversas": 0,
+   "gasto": 225.36,
+   "conversas": 32,
    "criado_em": "2026-12-14",
    "creative_id": "1190825733278492",
-   "nota": "Criado em 14/12 com criativo inline (asset_feed_spec + asset_customization_rules: arte 9:16 em stories/reels, 4:5 no resto). O caminho de 07/12 (ads_create_creative + ads_create_ad com creative_id) foi recusado 2x pela Meta (erro 10/5258008 'app restricted to MCP server access only'); o criativo 1870189964018105 ficou sem uso na biblioteca. Sem saudação própria (vale a padrão da Página), como os de 07/12."
+   "nota": "Criado em 14/12 com criativo inline (asset_feed_spec + asset_customization_rules: arte 9:16 em stories/reels, 4:5 no resto). O caminho de 07/12 (ads_create_creative + ads_create_ad com creative_id) foi recusado 2x pela Meta (erro 10/5258008 'app restricted to MCP server access only'); o criativo 1870189964018105 ficou sem uso na biblioteca. Sem saudação própria (vale a padrão da Página), como os de 07/12.",
+   "qualidade": {
+    "em": "2026-12-21",
+    "veredito": "cedo",
+    "leads": 25,
+    "maduras": 1,
+    "respondeu": 3,
+    "qualificadas": 0,
+    "clientes": 0,
+    "parceiro": 0,
+    "nada": 1,
+    "custo_por_qualificada": null
+   }
   }
  ],
  "frases_usadas": [
@@ -678,7 +726,7 @@
   "Seu plano de saúde é de associação ou sindicato?",
   "Chegou a carta de reajuste do plano de saúde?"
  ],
- "semanas_dentro_da_meta": 3,
+ "semanas_dentro_da_meta": 4,
  "primeira_execucao_feita": true,
  "orcamento_diario": 47.0,
  "teto_mensal": 1500.0,
@@ -748,19 +796,57 @@
    "custo": 10.43,
    "dentro": true,
    "escala": "não (teto: R$ 602,07 + R$ 56 × 18 dias = R$ 1.610,07 > R$ 1.500; e nenhum anúncio ativo com lead boa)"
+  },
+  {
+   "semana": "2026-12-21",
+   "gasto": 350.0,
+   "conversas": 47,
+   "custo": 7.45,
+   "dentro": true,
+   "escala": "não (teto: R$ 958,88 + R$ 56 × 11 dias = R$ 1.574,88 > R$ 1.500; e nenhum anúncio ativo com lead boa)"
   }
  ],
  "stories_motivo": "07/12/2026: ads_create_creative com placement_customizations (fallback = feed; facebook story/facebook_reels + instagram story/reels = arte 9:16) passou a ser aceito com WHATSAPP_MESSAGE depois da verificação do anunciante. Decisão do Mateus: preferir a arte certa nos stories à saudação personalizada (a origem continua rastreada pelo id do anúncio).",
  "reserva": [
+  {
+   "lote": "2026-12-21",
+   "id": "2026-12-21-Q8-rosto",
+   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
+  },
+  {
+   "lote": "2026-12-21",
+   "id": "2026-12-21-Q9-rosto",
+   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
+  },
   {
    "lote": "2026-12-14",
    "id": "2026-12-14-Q6-rosto",
    "situacao": "no repositório, não enviado (6 ativos no conjunto)"
   },
   {
+   "lote": "2026-12-21",
+   "id": "2026-12-21-Q7-rosto",
+   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
+  },
+  {
    "lote": "2026-12-14",
    "id": "2026-12-14-Q5-rosto",
    "situacao": "no repositório, não enviado (6 ativos no conjunto)"
+  },
+  {
+   "lote": "2026-12-21",
+   "id": "2026-12-21-Q8-sem",
+   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
+  },
+  {
+   "lote": "2026-12-21",
+   "id": "2026-12-21-Q9-sem",
+   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
+  },
+  {
+   "lote": "2026-12-21",
+   "id": "2026-12-21-Q7-sem",
+   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
   },
   {
    "lote": "2026-12-14",
@@ -851,8 +937,8 @@
    "custo": 6.8
   },
   "2026-12": {
-   "gasto_ate_14": 602.07,
-   "nota": "parcial, lido em 14/12 às 05h"
+   "gasto_ate_21": 958.88,
+   "nota": "parcial, lido em 21/12 às 05h"
   }
  },
  "anunciante_verificado": {
@@ -860,26 +946,26 @@
   "nome": "Serra Montenegro"
  },
  "qualidade_ultima": {
-  "arquivo_gerado_em": "2026-12-14T03:00:14-03:00",
-  "leads_de_anuncio": 197,
-  "maduras": 128,
-  "pct_sem_saber": 22.8,
+  "arquivo_gerado_em": "2026-12-21T03:00:10-03:00",
+  "leads_de_anuncio": 248,
+  "maduras": 169,
+  "pct_sem_saber": 23.8,
   "desfecho": {
    "cliente": 2,
    "em_negociacao": 0,
-   "qualificada": 1,
-   "qualificada_perdida": 0,
-   "parceiro": 8,
+   "qualificada": 0,
+   "qualificada_perdida": 1,
+   "parceiro": 10,
    "sem_caso": 13,
-   "nada": 61,
-   "em_aberto": 112
+   "nada": 89,
+   "em_aberto": 133
   },
-  "gasto_total": 1715.63,
-  "custo_por_qualificada": 571.88,
-  "custo_por_cliente": 857.82
+  "gasto_total": 2049.19,
+  "custo_por_qualificada": 683.06,
+  "custo_por_cliente": 1024.6
  },
  "publicos_excluidos": {
-  "conferido_em": "2026-12-14",
-  "nota": "Os dois conjuntos excluem 'SM · Excluir · leads sem perfil (Mirante)' (120247975940980449) e 'SM · Clientes (Mirante)' (120247975941320449). publicos-atual.json de 14/12: a última atualização das listas (13/12) foi recusada pela Meta ('lista não totalmente atualizada'); o Mirante tenta de novo sozinho. Semelhante (lookalike) não ligado: fora das regras da skill."
+  "conferido_em": "2026-12-21",
+  "nota": "Os dois conjuntos excluem 'SM · Excluir · leads sem perfil (Mirante)' (120247975940980449) e 'SM · Clientes (Mirante)' (120247975941320449), conferido em 21/12. publicos-atual.json de 21/12 03:00: 137 sem perfil, 7 clientes, 6 qualificadas, sem erro. Semelhante (lookalike): 13 de 100 pessoas, não criado."
  }
 }
