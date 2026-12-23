@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2026-12-23",
  "conta": "1121095817536023",
  "campanha_id": "120247111995320449",
  "conjunto_id": "120247111995300449",
@@ -195,7 +195,7 @@
    "estilo": null,
    "conjunto_id": "120247219210340449",
    "status": "ACTIVE",
-   "gasto": 24.91,
+   "gasto": 25.43,
    "conversas": 0,
    "criado_em": "2026-10-27",
    "copia_de": "120247127241200449"
@@ -481,8 +481,8 @@
    "par_ab": "Q1",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 82.64,
-   "conversas": 13,
+   "gasto": 184.63,
+   "conversas": 28,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
@@ -515,7 +515,7 @@
    "par_ab": "Q1",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 19.81,
+   "gasto": 22.91,
    "conversas": 1,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
@@ -583,7 +583,7 @@
    "par_ab": "Q2",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 36.95,
+   "gasto": 40.91,
    "conversas": 6,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
@@ -616,16 +616,18 @@
    "rosto": true,
    "par_ab": "Q4",
    "conjunto_id": "120247111995300449",
-   "status": "ACTIVE",
-   "gasto": 1.76,
-   "conversas": 0,
+   "status": "PAUSED",
+   "gasto": 9.45,
+   "conversas": 1,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
    "image_hash": "7c745b45f74c88ea6ee898f29961b716",
    "nota": "Criativo com arte por posicionamento (ads_create_creative + placement_customizations). Sem saudação própria: vale a saudação padrão da Página.",
    "creative_id": "1708159837598104",
-   "image_hash_stories": "5405ab69e389be1b3abdd7e21af63bd5"
+   "image_hash_stories": "5405ab69e389be1b3abdd7e21af63bd5",
+   "pausado_em": "2026-12-23",
+   "pausa_motivo": "Trocado no chat, a pedido do Mateus: ocupava uma das 6 vagas com R$ 9,45 e 1 conversa em 16 dias (era R$ 1,76 e 0 conversas no resumo de 21/12; comecou a entregar depois). O tema CNPJ segue no ar na versao sem rosto. Entrou no lugar o Q8 adesao com rosto."
   },
   {
    "ad_id": "120247921589200449",
@@ -639,8 +641,8 @@
    "par_ab": "Q4",
    "conjunto_id": "120247111995300449",
    "status": "ACTIVE",
-   "gasto": 15.89,
-   "conversas": 1,
+   "gasto": 16.94,
+   "conversas": 2,
    "criado_em": "2026-12-07",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
@@ -671,7 +673,7 @@
    "estilo": "retrato",
    "rosto": true,
    "status": "ACTIVE",
-   "gasto": 225.36,
+   "gasto": 225.8,
    "conversas": 32,
    "criado_em": "2026-12-14",
    "creative_id": "1190825733278492",
@@ -687,7 +689,30 @@
     "parceiro": 0,
     "nada": 1,
     "custo_por_qualificada": null
-   }
+   },
+   "conjunto_id": "120247111995300449"
+  },
+  {
+   "ad_id": "120248164179120449",
+   "nome": "SM · 2026-12-21 · Q8 adesão · com rosto · feed+stories",
+   "origem": "skill",
+   "lote": "2026-12-21",
+   "formato": "imagem",
+   "gancho": "adesao",
+   "estilo": "retrato",
+   "rosto": true,
+   "par_ab": "2026-12-21-Q8-sem",
+   "conjunto_id": "120247111995300449",
+   "status": "PENDING_REVIEW",
+   "gasto": 0,
+   "conversas": 0,
+   "criado_em": "2026-12-23",
+   "creative_id": "30393788203541031",
+   "image_hash": "a6c267f6e449d2eed069cd46a12d5592",
+   "image_hash_stories": "d67c12c58755eb8f8b7bb6f7d3043871",
+   "stories": "arte_propria",
+   "saudacao_whatsapp": false,
+   "nota": "Criado no chat em 23/12 (fora da rodada), a pedido do Mateus, no lugar do Q4 CNPJ com rosto. Criativo inline (asset_feed_spec + asset_customization_rules: 9:16 em stories/reels, 4:5 no feed), igual ao de 14/12. Gancho adesao nunca testado. Sem saudacao propria (vale a padrao da Pagina)."
   }
  ],
  "frases_usadas": [
@@ -728,7 +753,7 @@
  ],
  "semanas_dentro_da_meta": 4,
  "primeira_execucao_feita": true,
- "orcamento_diario": 47.0,
+ "orcamento_diario": 46,
  "teto_mensal": 1500.0,
  "conjunto_reels_id": "120247219210340449",
  "conjunto_reels_teto_diario": 6.0,
@@ -748,7 +773,7 @@
    "Tenho o boleto e quero enviar para análise",
    "Cliquei sem querer"
   ],
-  "nota": "Os anúncios com arte por posicionamento não levam saudação própria (o ads_create_creative não define); vale a saudação padrão da Página."
+  "nota": "Os anúncios com arte por posicionamento não levam saudação própria (o ads_create_creative não define); vale a saudação padrão da Página. | 23/12: confirmado que saudacao propria e arte por posicionamento nos stories sao excludentes neste criativo (o page_welcome_message vive no link_data; o asset_feed_spec nao o aceita). Caminho sem perder a arte: por as 4 perguntas prontas como saudacao/ice breakers padrao da Pagina (WhatsApp Business / Meta Business Suite), que vale para os 6 anuncios. Pendente de decisao do Mateus."
  },
  "regras_texto": [
   "A manchete sempre diz 'plano de saúde' por extenso (nunca só 'plano'), para ficar claro do que se trata (Mateus, 09/11/2026).",
@@ -808,11 +833,6 @@
  ],
  "stories_motivo": "07/12/2026: ads_create_creative com placement_customizations (fallback = feed; facebook story/facebook_reels + instagram story/reels = arte 9:16) passou a ser aceito com WHATSAPP_MESSAGE depois da verificação do anunciante. Decisão do Mateus: preferir a arte certa nos stories à saudação personalizada (a origem continua rastreada pelo id do anúncio).",
  "reserva": [
-  {
-   "lote": "2026-12-21",
-   "id": "2026-12-21-Q8-rosto",
-   "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
-  },
   {
    "lote": "2026-12-21",
    "id": "2026-12-21-Q9-rosto",
