@@ -935,6 +935,12 @@
    "desde": "2026-12-07",
    "tipo": "permissao_da_tarefa",
    "detalhe": "Na rodada de 07/12 a verificação de permissão da própria tarefa agendada recusou publicar o rascunho do anúncio (ads_activate_entity no anúncio). A publicação do orçamento da campanha foi aceita. Mesmo sem esse bloqueio, a Meta recusaria pelo anunciante não verificado."
+  },
+  {
+   "em": "2026-12-23",
+   "o_que": "Trocar optimization_goal de CONVERSATIONS para LEAD_GENERATION",
+   "erro": "1885760 Optimization for Ad Delivery Selections Must Be the Same",
+   "detalhe": "Campanha com lance de menor custo exige mesma otimizacao em todos os conjuntos; a Meta manda duplicar a campanha. Revertido, sem pendencia. So e possivel com campanha nova, decisao do Mateus."
   }
  ],
  "rascunho_alheio": {
