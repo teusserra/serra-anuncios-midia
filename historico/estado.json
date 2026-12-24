@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24T23:06:19.884701+00:00",
  "conta": "1121095817536023",
  "campanha_id": "120247111995320449",
  "conjunto_id": "120247111995300449",
@@ -749,7 +749,15 @@
   "Você cuida do plano de saúde dos seus pais?",
   "Seu plano de saúde cobra acima do devido?",
   "Seu plano de saúde é de associação ou sindicato?",
-  "Chegou a carta de reajuste do plano de saúde?"
+  "Chegou a carta de reajuste do plano de saúde?",
+  "Quanto o plano de saúde tira do seu contracheque?",
+  "O plano de saúde da sua empresa subiu na renovação?",
+  "Na faixa dos 59, quanto o plano de saúde subiu?",
+  "Três anos de reajuste no plano de saúde: quanto deu?",
+  "Todo aumento do plano de saúde é permitido?",
+  "Entrou no plano de saúde por uma associação?",
+  "Paga o plano de saúde de alguém da família?",
+  "O plano de saúde avisou o aumento sem mostrar a conta?"
  ],
  "semanas_dentro_da_meta": 4,
  "primeira_execucao_feita": true,
@@ -990,8 +998,28 @@
   "custo_por_qualificada": 683.06,
   "custo_por_cliente": 1024.6
  },
- "publicos_excluidos": {
-  "conferido_em": "2026-12-21",
-  "nota": "Os dois conjuntos excluem 'SM · Excluir · leads sem perfil (Mirante)' (120247975940980449) e 'SM · Clientes (Mirante)' (120247975941320449), conferido em 21/12. publicos-atual.json de 21/12 03:00: 137 sem perfil, 7 clientes, 6 qualificadas, sem erro. Semelhante (lookalike): 13 de 100 pessoas, não criado."
- }
+ "publicos_excluidos": [
+  {
+   "id": "120247975941320449",
+   "nome": "SM · Clientes (Mirante)"
+  },
+  {
+   "id": "120247975940980449",
+   "nome": "SM · Excluir · leads sem perfil (Mirante)"
+  },
+  {
+   "id": "120248183286680449",
+   "nome": "SM · Excluir · lead perdida outra área (Mirante)",
+   "criado_em": "2026-12-24",
+   "vazio": true
+  }
+ ],
+ "publico_semelhanca": {
+  "id": "120248183286630449",
+  "nome": "SM · Semelhante 1% · Clientes (Mirante)",
+  "origem": "120247975941320449",
+  "ratio": 0.01,
+  "criado_em": "2026-12-24"
+ },
+ "conjunto_qualidade_id": "120248183298370449"
 }
