@@ -757,7 +757,10 @@
   "Todo aumento do plano de saúde é permitido?",
   "Entrou no plano de saúde por uma associação?",
   "Paga o plano de saúde de alguém da família?",
-  "O plano de saúde avisou o aumento sem mostrar a conta?"
+  "O plano de saúde avisou o aumento sem mostrar a conta?",
+  "Na aposentadoria, o que muda no plano de saúde?",
+  "O plano de saúde sobe mais que o seu auxílio-saúde?",
+  "O plano de saúde subiu no seu contracheque?"
  ],
  "semanas_dentro_da_meta": 4,
  "primeira_execucao_feita": true,

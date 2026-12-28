@@ -1,0 +1,92 @@
+{
+ "versoes": [
+  {
+   "id": "Q18-rosto",
+   "estilo": "retrato",
+   "gancho": "servidor-folha",
+   "kicker": "Servidor público",
+   "fs": 84,
+   "titulo": "O *plano de saúde* subiu no seu contracheque?",
+   "sub": "A folha é só o caminho do pagamento: *quem define o reajuste é o contrato.*",
+   "texto_principal": "O plano de saúde só passa pela folha do contracheque; o reajuste vem do contrato. Cada contrato exige análise própria.",
+   "paleta": {
+    "fundo": "#1f2420",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   }
+  },
+  {
+   "id": "Q18-sem",
+   "estilo": "clausula",
+   "gancho": "servidor-folha",
+   "kicker": "Servidor público",
+   "clausula": "Consignação em folha",
+   "selo": "REGRA DO\nREAJUSTE",
+   "fs": 84,
+   "titulo": "O *plano de saúde* subiu no seu contracheque?",
+   "sub": "A folha é só o caminho do pagamento: *quem define o reajuste é o contrato.*",
+   "texto_principal": "O plano de saúde só passa pela folha do contracheque; o reajuste vem do contrato. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q19-rosto",
+   "estilo": "retrato",
+   "gancho": "servidor-aposentadoria",
+   "kicker": "Servidor aposentado",
+   "fs": 80,
+   "titulo": "Na aposentadoria, o que muda no *plano de saúde*?",
+   "sub": "Faixa de idade e reajuste anual *podem chegar no mesmo ano.*",
+   "texto_principal": "Faixa de idade e reajuste anual do plano de saúde podem chegar juntos na aposentadoria. Cada contrato exige análise própria.",
+   "paleta": {
+    "fundo": "#2c3428",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   }
+  },
+  {
+   "id": "Q19-sem",
+   "estilo": "clausula",
+   "gancho": "servidor-aposentadoria",
+   "kicker": "Servidor aposentado",
+   "clausula": "Variação por faixa etária",
+   "selo": "REAJUSTE\nANUAL",
+   "paleta": {
+    "fundo": "#333236",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   },
+   "fs": 80,
+   "titulo": "Na aposentadoria, o que muda no *plano de saúde*?",
+   "sub": "Faixa de idade e reajuste anual *podem chegar no mesmo ano.*",
+   "texto_principal": "Faixa de idade e reajuste anual do plano de saúde podem chegar juntos na aposentadoria. Cada contrato exige análise própria."
+  },
+  {
+   "id": "Q20-rosto",
+   "estilo": "retrato",
+   "gancho": "servidor-auxilio",
+   "kicker": "Auxílio-saúde",
+   "fs": 78,
+   "titulo": "O *plano de saúde* sobe mais que o seu auxílio-saúde?",
+   "sub": "A diferença sai do seu bolso, e *o reajuste do contrato tem regra.*",
+   "texto_principal": "Quando o plano de saúde sobe mais que o auxílio-saúde, a diferença sai do bolso. Cada contrato exige análise própria.",
+   "paleta": {
+    "fundo": "#333236",
+    "txt": "#f3ebe4",
+    "acento": "#c2a066"
+   }
+  },
+  {
+   "id": "Q20-sem",
+   "estilo": "tipografico",
+   "gancho": "servidor-auxilio",
+   "kicker": "Auxílio-saúde",
+   "num": "R$",
+   "fs_num": 470,
+   "y_num": 110,
+   "x_num": 80,
+   "fs": 78,
+   "titulo": "O *plano de saúde* sobe mais que o seu auxílio-saúde?",
+   "sub": "A diferença sai do seu bolso, e *o reajuste do contrato tem regra.*",
+   "texto_principal": "Quando o plano de saúde sobe mais que o auxílio-saúde, a diferença sai do bolso. Cada contrato exige análise própria."
+  }
+ ]
+}
