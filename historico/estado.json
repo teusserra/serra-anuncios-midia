@@ -776,6 +776,19 @@
     "mirante_conversas": 7,
     "mirante_status": "ativo"
    }
+  },
+  {
+   "ad_id": "120248229219850449",
+   "nome": "SM · 2026-12-28 · Q20 auxílio-saúde · com rosto · feed+stories · Pará",
+   "origem": "skill",
+   "lote": "2026-12-28",
+   "estilo": "retrato",
+   "gancho": "servidor-auxilio",
+   "conjunto_id": "120248229197770449",
+   "status": "IN_PROCESS",
+   "gasto": 0,
+   "conversas": 0,
+   "criado_em": "2026-12-28"
   }
  ],
  "frases_usadas": [
@@ -827,7 +840,7 @@
  ],
  "semanas_dentro_da_meta": 4,
  "primeira_execucao_feita": true,
- "orcamento_diario": 45,
+ "orcamento_diario": 40,
  "teto_mensal": 1500.0,
  "conjunto_reels_id": "120247219210340449",
  "conjunto_reels_teto_diario": 6.0,
@@ -915,11 +928,6 @@
   {
    "lote": "2026-12-28",
    "id": "2026-12-28-Q19-rosto",
-   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
-  },
-  {
-   "lote": "2026-12-28",
-   "id": "2026-12-28-Q20-rosto",
    "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
   },
   {
@@ -1180,5 +1188,13 @@
   "clientes": 7,
   "qualificadas": 7,
   "erro": null
+ },
+ "conjunto_principal_teto_diario": 24.0,
+ "conjunto_para": {
+  "id": "120248229197770449",
+  "teto_diario": 10.0,
+  "desde": "2026-12-28",
+  "anuncio": "120248229219850449",
+  "regra": "Teste pedido pelo Mateus: Amapa ate R$ 30/dia (principal 24 + Reels 6) e Para ate R$ 10/dia. Nao criar anuncio aqui, nao subir tetos nem aplicar a escala de 20% sem pedido dele. Relatar em linha separada e julgar por lead boa."
  }
 }

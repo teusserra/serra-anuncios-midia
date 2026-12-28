@@ -106,8 +106,8 @@
    "arquivo_stories": "Q20-rosto-stories.jpg",
    "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ceb8bb7f07c85466de349f92ce2b053c7998f183/lotes/2026-12-28/Q20-rosto-feed.jpg",
    "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/ceb8bb7f07c85466de349f92ce2b053c7998f183/lotes/2026-12-28/Q20-rosto-stories.jpg",
-   "no_ar": false,
-   "ad_id": null
+   "no_ar": true,
+   "ad_id": "120248229219850449"
   },
   {
    "id": "2026-12-28-Q20-sem",
