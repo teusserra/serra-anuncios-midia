@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-28T08:01:52.620751+00:00",
+ "atualizado_em": "2026-12-28",
  "conta": "1121095817536023",
  "campanha_id": "120247111995320449",
  "conjunto_id": "120247111995300449",
@@ -827,7 +827,7 @@
  ],
  "semanas_dentro_da_meta": 4,
  "primeira_execucao_feita": true,
- "orcamento_diario": 46,
+ "orcamento_diario": 45,
  "teto_mensal": 1500.0,
  "conjunto_reels_id": "120247219210340449",
  "conjunto_reels_teto_diario": 6.0,
