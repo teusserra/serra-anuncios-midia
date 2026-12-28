@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-24T23:06:19.884701+00:00",
+ "atualizado_em": "2026-12-28T08:01:52.620751+00:00",
  "conta": "1121095817536023",
  "campanha_id": "120247111995320449",
  "conjunto_id": "120247111995300449",
@@ -55,7 +55,7 @@
    "conversas": 7,
    "nota": "Pausado em 09/11/2026 a pedido do Mateus (carrossel; limite de 6 ativos)",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
     "leads": 1,
     "maduras": 1,
@@ -64,7 +64,10 @@
     "clientes": 0,
     "parceiro": 0,
     "nada": 1,
-    "custo_por_qualificada": null
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 60.92,
+    "mirante_conversas": 7,
+    "mirante_status": "pausado"
    }
   },
   {
@@ -117,16 +120,19 @@
    "criado_em": "2026-10-27",
    "stories": "so_feed",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "traz_parceiro",
     "leads": 24,
-    "maduras": 23,
-    "respondeu": 10,
+    "maduras": 24,
+    "respondeu": 11,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 4,
-    "nada": 14,
-    "custo_por_qualificada": null
+    "nada": 15,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 333.13,
+    "mirante_conversas": 48,
+    "mirante_status": "pausado"
    },
    "nota": "pausado 07/12: substituído pelo lote v5 (teste A/B com e sem rosto)"
   },
@@ -145,16 +151,19 @@
    "criado_em": "2026-10-27",
    "stories": "so_feed",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "fraco",
     "leads": 71,
-    "maduras": 70,
+    "maduras": 71,
     "respondeu": 33,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 2,
-    "nada": 41,
-    "custo_por_qualificada": null
+    "nada": 42,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 710.34,
+    "mirante_conversas": 112,
+    "mirante_status": "pausado"
    },
    "nota": "pausado 07/12 pelo Mateus no chat (foto da Rita atraía público errado; nunca mais usar o rosto da Rita)"
   },
@@ -173,16 +182,19 @@
    "criado_em": "2026-10-27",
    "stories": "so_feed",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "fraco",
     "leads": 25,
-    "maduras": 24,
+    "maduras": 25,
     "respondeu": 17,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 0,
-    "nada": 8,
-    "custo_por_qualificada": null
+    "nada": 9,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 312.02,
+    "mirante_conversas": 52,
+    "mirante_status": "pausado"
    },
    "nota": "pausado 07/12: substituído pelo lote v5"
   },
@@ -300,16 +312,19 @@
    "stories": "so_feed",
    "saudacao_whatsapp": true,
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
     "leads": 2,
     "maduras": 2,
     "respondeu": 2,
     "qualificadas": 1,
     "clientes": 1,
-    "parceiro": 0,
+    "parceiro": 1,
     "nada": 0,
-    "custo_por_qualificada": 64.92
+    "custo_por_qualificada": 64.92,
+    "mirante_gasto_total": 64.92,
+    "mirante_conversas": 6,
+    "mirante_status": "pausado"
    },
    "pausado_em": "2026-11-30",
    "pausa_motivo": "Corte B: R$ 64,78 e 6 conversas (R$ 10,80 cada), acima de 2 × R$ 5,30 = R$ 10,60; veredito do Mirante 'cedo' (2 leads, 1 em negociação), sem proteção"
@@ -491,16 +506,19 @@
    "creative_id": "995619993236874",
    "image_hash_stories": "7c7df897d3fcbbf5cd2abfac8cae9ca3",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
-    "leads": 10,
-    "maduras": 1,
-    "respondeu": 2,
+    "leads": 42,
+    "maduras": 5,
+    "respondeu": 11,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 1,
-    "nada": 0,
-    "custo_por_qualificada": null
+    "nada": 4,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 299.01,
+    "mirante_conversas": 49,
+    "mirante_status": "ativo"
    }
   },
   {
@@ -525,7 +543,7 @@
    "creative_id": "1710491414422215",
    "image_hash_stories": "14e573e8cbaf7fe68b94aee07b618d1f",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
     "leads": 1,
     "maduras": 0,
@@ -534,7 +552,10 @@
     "clientes": 0,
     "parceiro": 0,
     "nada": 0,
-    "custo_por_qualificada": null
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 22.98,
+    "mirante_conversas": 1,
+    "mirante_status": "pausado"
    }
   },
   {
@@ -559,16 +580,19 @@
    "creative_id": "1522647566453648",
    "image_hash_stories": "9f065647acf650a82f269f3517bf06b3",
    "qualidade": {
-    "em": "2026-12-21",
-    "veredito": "cedo",
+    "em": "2026-12-28",
+    "veredito": "nao_traz_nada",
     "leads": 15,
-    "maduras": 0,
+    "maduras": 15,
     "respondeu": 3,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 0,
-    "nada": 0,
-    "custo_por_qualificada": null
+    "nada": 12,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 248.03,
+    "mirante_conversas": 21,
+    "mirante_status": "pausado"
    }
   },
   {
@@ -593,16 +617,19 @@
    "creative_id": "1661954632062344",
    "image_hash_stories": "f94268fc9f34451550a8d0b41f6f2e04",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
-    "leads": 5,
+    "leads": 6,
     "maduras": 0,
-    "respondeu": 1,
+    "respondeu": 2,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 0,
     "nada": 0,
-    "custo_por_qualificada": null
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 43.09,
+    "mirante_conversas": 7,
+    "mirante_status": "ativo"
    }
   },
   {
@@ -627,7 +654,22 @@
    "creative_id": "1708159837598104",
    "image_hash_stories": "5405ab69e389be1b3abdd7e21af63bd5",
    "pausado_em": "2026-12-23",
-   "pausa_motivo": "Trocado no chat, a pedido do Mateus: ocupava uma das 6 vagas com R$ 9,45 e 1 conversa em 16 dias (era R$ 1,76 e 0 conversas no resumo de 21/12; comecou a entregar depois). O tema CNPJ segue no ar na versao sem rosto. Entrou no lugar o Q8 adesao com rosto."
+   "pausa_motivo": "Trocado no chat, a pedido do Mateus: ocupava uma das 6 vagas com R$ 9,45 e 1 conversa em 16 dias (era R$ 1,76 e 0 conversas no resumo de 21/12; comecou a entregar depois). O tema CNPJ segue no ar na versao sem rosto. Entrou no lugar o Q8 adesao com rosto.",
+   "qualidade": {
+    "em": "2026-12-28",
+    "veredito": "cedo",
+    "leads": 1,
+    "maduras": 0,
+    "respondeu": 1,
+    "qualificadas": 0,
+    "clientes": 0,
+    "parceiro": 0,
+    "nada": 0,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 9.45,
+    "mirante_conversas": 1,
+    "mirante_status": "pausado"
+   }
   },
   {
    "ad_id": "120247921589200449",
@@ -651,16 +693,19 @@
    "creative_id": "2981391072216641",
    "image_hash_stories": "21bb3916acc564c8598affcd36b006b6",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
-    "leads": 1,
+    "leads": 2,
     "maduras": 0,
-    "respondeu": 1,
+    "respondeu": 2,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 0,
     "nada": 0,
-    "custo_por_qualificada": null
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 18.47,
+    "mirante_conversas": 2,
+    "mirante_status": "pausado"
    }
   },
   {
@@ -679,16 +724,19 @@
    "creative_id": "1190825733278492",
    "nota": "Criado em 14/12 com criativo inline (asset_feed_spec + asset_customization_rules: arte 9:16 em stories/reels, 4:5 no resto). O caminho de 07/12 (ads_create_creative + ads_create_ad com creative_id) foi recusado 2x pela Meta (erro 10/5258008 'app restricted to MCP server access only'); o criativo 1870189964018105 ficou sem uso na biblioteca. Sem saudação própria (vale a padrão da Página), como os de 07/12.",
    "qualidade": {
-    "em": "2026-12-21",
+    "em": "2026-12-28",
     "veredito": "cedo",
-    "leads": 25,
+    "leads": 27,
     "maduras": 1,
     "respondeu": 3,
     "qualificadas": 0,
     "clientes": 0,
     "parceiro": 0,
     "nada": 1,
-    "custo_por_qualificada": null
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 228.16,
+    "mirante_conversas": 33,
+    "mirante_status": "ativo"
    },
    "conjunto_id": "120247111995300449"
   },
@@ -712,7 +760,22 @@
    "image_hash_stories": "d67c12c58755eb8f8b7bb6f7d3043871",
    "stories": "arte_propria",
    "saudacao_whatsapp": false,
-   "nota": "Criado no chat em 23/12 (fora da rodada), a pedido do Mateus, no lugar do Q4 CNPJ com rosto. Criativo inline (asset_feed_spec + asset_customization_rules: 9:16 em stories/reels, 4:5 no feed), igual ao de 14/12. Gancho adesao nunca testado. Sem saudacao propria (vale a padrao da Pagina)."
+   "nota": "Criado no chat em 23/12 (fora da rodada), a pedido do Mateus, no lugar do Q4 CNPJ com rosto. Criativo inline (asset_feed_spec + asset_customization_rules: 9:16 em stories/reels, 4:5 no feed), igual ao de 14/12. Gancho adesao nunca testado. Sem saudacao propria (vale a padrao da Pagina).",
+   "qualidade": {
+    "em": "2026-12-28",
+    "veredito": "cedo",
+    "leads": 5,
+    "maduras": 1,
+    "respondeu": 2,
+    "qualificadas": 0,
+    "clientes": 0,
+    "parceiro": 0,
+    "nada": 1,
+    "custo_por_qualificada": null,
+    "mirante_gasto_total": 47.77,
+    "mirante_conversas": 7,
+    "mirante_status": "ativo"
+   }
   }
  ],
  "frases_usadas": [
@@ -845,6 +908,86 @@
  "stories_motivo": "07/12/2026: ads_create_creative com placement_customizations (fallback = feed; facebook story/facebook_reels + instagram story/reels = arte 9:16) passou a ser aceito com WHATSAPP_MESSAGE depois da verificação do anunciante. Decisão do Mateus: preferir a arte certa nos stories à saudação personalizada (a origem continua rastreada pelo id do anúncio).",
  "reserva": [
   {
+   "lote": "2026-12-28",
+   "id": "2026-12-28-Q18-rosto",
+   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
+  },
+  {
+   "lote": "2026-12-28",
+   "id": "2026-12-28-Q19-rosto",
+   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
+  },
+  {
+   "lote": "2026-12-28",
+   "id": "2026-12-28-Q20-rosto",
+   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
+  },
+  {
+   "lote": "2026-12-28",
+   "id": "2026-12-28-Q18-sem",
+   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
+  },
+  {
+   "lote": "2026-12-28",
+   "id": "2026-12-28-Q19-sem",
+   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
+  },
+  {
+   "lote": "2026-12-28",
+   "id": "2026-12-28-Q20-sem",
+   "situacao": "no repositório, não enviado (rodada de 28/12 sem acesso à Meta: conector desconectado)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q14-rosto",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q16-rosto",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q17-rosto",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q13-rosto",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q15-rosto",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q13-sem",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q14-sem",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q15-sem",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q16-sem",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
+   "lote": "2026-12-24",
+   "id": "2026-12-24-Q17-sem",
+   "situacao": "no repositório, não enviado (pronto para a rotação; ver anuncios.json do lote)"
+  },
+  {
    "lote": "2026-12-21",
    "id": "2026-12-21-Q9-rosto",
    "situacao": "no repositório, não enviado (6 ativos no conjunto, nenhum corte)"
@@ -952,6 +1095,12 @@
    "o_que": "Trocar optimization_goal de CONVERSATIONS para LEAD_GENERATION",
    "erro": "1885760 Optimization for Ad Delivery Selections Must Be the Same",
    "detalhe": "Campanha com lance de menor custo exige mesma otimizacao em todos os conjuntos; a Meta manda duplicar a campanha. Revertido, sem pendencia. So e possivel com campanha nova, decisao do Mateus."
+  },
+  {
+   "desde": "2026-12-28",
+   "tipo": "conector_meta_desconectado",
+   "detalhe": "Na rodada de 28/12 o conector Meta Ads da conta Claude estava com o acesso vencido (precisa reconectar). Sem ele, nenhuma leitura nem mudança na Meta foi feita: sem números da semana, sem cortes, sem reposição, sem escala, sem conferência do teto. Lote 2026-12-28 gerado e guardado na reserva.",
+   "resolvido_em": null
   }
  ],
  "rascunho_alheio": {
@@ -983,23 +1132,23 @@
   "nome": "Serra Montenegro"
  },
  "qualidade_ultima": {
-  "arquivo_gerado_em": "2026-12-21T03:00:10-03:00",
-  "leads_de_anuncio": 248,
-  "maduras": 169,
-  "pct_sem_saber": 23.8,
+  "arquivo_gerado_em": "2026-12-28T03:00:10-03:00",
+  "leads_de_anuncio": 304,
+  "maduras": 203,
+  "pct_sem_saber": 24,
   "desfecho": {
    "cliente": 2,
    "em_negociacao": 0,
-   "qualificada": 0,
+   "qualificada": 1,
    "qualificada_perdida": 1,
-   "parceiro": 10,
+   "parceiro": 12,
    "sem_caso": 13,
-   "nada": 89,
-   "em_aberto": 133
+   "nada": 114,
+   "em_aberto": 161
   },
-  "gasto_total": 2049.19,
-  "custo_por_qualificada": 683.06,
-  "custo_por_cliente": 1024.6
+  "gasto_total": 2398.29,
+  "custo_por_qualificada": 599.57,
+  "custo_por_cliente": 1199.15
  },
  "publicos_excluidos": [
   {
@@ -1024,5 +1173,12 @@
   "ratio": 0.01,
   "criado_em": "2026-12-24"
  },
- "conjunto_qualidade_id": "120248183298370449"
+ "conjunto_qualidade_id": "120248183298370449",
+ "publicos_ultimo_arquivo": {
+  "gerado_em": "2026-12-28T03:00:29-03:00",
+  "sem_perfil": 184,
+  "clientes": 7,
+  "qualificadas": 7,
+  "erro": null
+ }
 }
