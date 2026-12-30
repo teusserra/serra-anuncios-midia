@@ -124,9 +124,10 @@
    "arquivo_feed": "Q12-sem-feed.jpg",
    "arquivo_stories": "Q12-sem-stories.jpg",
    "url_feed": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/e0bc2e033393012ee2ad32a8f6dbb218a3fa9e1d/lotes/2026-12-24/Q12-sem-feed.jpg",
-   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/e0bc2e033393012ee2ad32a8f6dbb218a3fa9e1d/lotes/2026-12-24/Q12-sem-stories.jpg",
+   "url_stories": "https://raw.githubusercontent.com/teusserra/serra-anuncios-midia/7222fee7b2b371c8075688a964ca8270312630d3/lotes/2026-12-24/Q12-sem-stories.jpg",
    "no_ar": true,
-   "ad_id": "120248183306540449"
+   "ad_id": "120248183306540449",
+   "nota": "30/12: stories refeito com o numeral dentro da area de seguranca. O anuncio 120248183306540449 (conjunto cancelado) usa a arte antiga; para o Para, criar anuncio novo com estas URLs."
   },
   {
    "id": "2026-12-24-Q13-rosto",
